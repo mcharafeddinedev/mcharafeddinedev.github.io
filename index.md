@@ -25,22 +25,6 @@ I'm open to junior and associate roles in game design, technical design, design 
 
 ---
 
-## In Development
-
-<div class="in-development" markdown="1">
-
-Unannounced Round-Based Zombies FPS · Unreal Engine 5.5 · Private playtests
-
-Unannounced Sci-Fi Job & Automation Sim · In development
-
-Unannounced Medieval Fantasy Shop Sim · In development
-
-More details when each game is announced.
-
-</div>
-
----
-
 ## Featured Work
 
 <div class="home-cards">
