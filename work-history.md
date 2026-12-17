@@ -1,14 +1,16 @@
 ---
 title: Experience
-description: "Experience and education — Gameplay Engineer and Technical Designer at Gold Leaf Interactive."
+description: "Experience and education. Game design, technical design, gameplay feel, QA, and production at Gold Leaf Interactive."
 nav_order: 3
 ---
 
 # Experience
 
-Open to gameplay engineering and technical design work, including generalist, production, and QA-adjacent roles.
+Open to junior and associate game design, technical design, design/functional QA, and production roles. Based in Houston, TX.
 
-**Resume (PDF):** [MC_1PageResume.pdf](/assets/MC_1PageResume.pdf)
+**Design Resume (PDF):** [MC_Resume_Design.pdf](/assets/MC_Resume_Design.pdf)
+
+**QA and Production Resume (PDF):** [MC_Resume_QA_Production.pdf](/assets/MC_Resume_QA_Production.pdf)
 
 ---
 
@@ -16,7 +18,7 @@ Open to gameplay engineering and technical design work, including generalist, pr
 
 <div class="history-entry">
   <div class="history-row">
-    <span class="history-title">Independent Game Developer / Gameplay Engineer & Technical Designer</span>
+    <span class="history-title">Solo Game Designer & Developer / Technical Design & Gameplay Feel</span>
     <span class="history-date">2024 - Present</span>
   </div>
   <div class="history-meta">Gold Leaf Interactive · Houston, TX</div>
@@ -25,8 +27,8 @@ Open to gameplay engineering and technical design work, including generalist, pr
 - Games on itch and Steam, in Unreal and Unity. See [Projects](projects).
 - Mechanics, tuning, pacing, and the parts of a build a player actually touches, including browser games and an arcade cabinet.
 - Playtesting as part of making the game: feel, edge cases, and notes I can act on.
-- This site, and the public [GameDev-Portfolio](https://github.com/mcharafeddinedev/GameDev-Portfolio) repos.
-- An unannounced wave survival FPS in UE 5.5 (C++), in private beta. Details on [Projects](projects).
+- This site, and the public [GameDev Portfolio](https://github.com/mcharafeddinedev/GameDev-Portfolio) repo.
+- An unannounced round-based zombies FPS in UE 5.5, in private playtests. Details on [Projects](projects).
 
 ---
 
@@ -40,7 +42,7 @@ Open to gameplay engineering and technical design work, including generalist, pr
   <div class="history-meta">Complete Digestive Disease Care · Houston</div>
 </div>
 
-Travel and locum scheduling for a physician; urgent itinerary changes and coordination. IT assistance.
+Physician travel and locum scheduling, urgent itinerary changes, and IT support.
 
 <div class="history-entry">
   <div class="history-row">
@@ -82,10 +84,10 @@ Code (C# / C++ / Blueprints-level), design pipelines, technical art, level desig
 
 <div class="history-entry">
   <div class="history-row">
-    <span class="history-title">B.S. in University Studies of Veterinary Medicine</span>
+    <span class="history-title">B.S. in University Studies</span>
     <span class="history-date">May 2020</span>
   </div>
-  <div class="history-meta">Concentration in Biomedical Sciences · Dual minors: Psychology & Public Health · Texas A&M University · College Station, TX</div>
+  <div class="history-meta">Texas A&M University · College Station, TX</div>
 </div>
 
 ## Leadership (_Kappa Sigma_ · College Station)

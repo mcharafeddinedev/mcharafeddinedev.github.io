@@ -68,7 +68,7 @@
         y: rand(0, H),
         length: rand(50, 150),
         speed: rand(10, 30),
-        alpha: rand(0.1, 0.3)
+        alpha: rand(0.05, 0.15)
       });
     }
   }
@@ -126,7 +126,7 @@
       if (sl.y + sl.length < 0) {
         sl.y = H + rand(10, 50);
         sl.x = rand(0, W);
-        sl.alpha = rand(0.1, 0.3);
+        sl.alpha = rand(0.05, 0.15);
       }
 
       // glow pass
@@ -149,7 +149,7 @@
 
   function drawCRTScanlines() {
     // Sparse, faint lines; slow low-amplitude pulse (was ~0.10–0.20 opacity, pulse * 2.0)
-    var opacity = 0.035 + Math.sin(animationTime * 0.55) * 0.012;
+    var opacity = 0.018 + Math.sin(animationTime * 0.55) * 0.006;
     ctx.strokeStyle = 'rgba(0, 42, 0, ' + opacity + ')';
     ctx.lineWidth = 1;
     ctx.beginPath();
@@ -167,7 +167,7 @@
     }
 
     var sweepHeight = 120;
-    var opacity = 0.055 + Math.sin(animationTime * 0.95) * 0.018;
+    var opacity = 0.028 + Math.sin(animationTime * 0.95) * 0.009;
     var grad = ctx.createLinearGradient(0, lightSweepY, 0, lightSweepY + sweepHeight);
     grad.addColorStop(0, 'rgba(20, 200, 20, 0)');
     grad.addColorStop(0.5, 'rgba(20, 200, 20, ' + opacity + ')');
@@ -197,7 +197,7 @@
       s.x = wrapCoord(s.x, W, 50);
       s.y = wrapCoord(s.y, H, 50);
 
-      var alpha = 0.4 + Math.sin(animationTime * 2.5 + s.phase) * 0.2;
+      var alpha = 0.1 + Math.sin(animationTime * 2.5 + s.phase) * 0.05;
       var shimmer = 0.5 + 0.5 * Math.sin(animationTime * 4 + s.phase * 2 + s.rotation);
 
       var sz = s.size;
@@ -256,7 +256,7 @@
       e.x = wrapCoord(e.x, W, 30);
       e.y = wrapCoord(e.y, H, 30);
 
-      var alpha = 0.5 + Math.sin(animationTime * 3.0 + e.phase) * 0.3;
+      var alpha = 0.12 + Math.sin(animationTime * 3.0 + e.phase) * 0.07;
       var shimmer = 0.5 + 0.5 * Math.sin(animationTime * 5 + e.phase * 3);
       var sz = e.size * (0.8 + shimmer * 0.4);
 

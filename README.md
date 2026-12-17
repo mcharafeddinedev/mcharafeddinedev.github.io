@@ -23,10 +23,10 @@ The public site for the studio: the games, and a short note on what's in progres
 
 ## My Development Focus
 
-- Unreal Engine & Unity development
-- Gameplay programming & systems design  
-- C++ and engine-level exploration  
-- Tooling, automation, and editor workflows  
+- Game design, technical design, and gameplay feel
+- Unreal Engine and Unity production
+- Design and functional QA, builds, and publishing
+- Solo studio work across the full production loop
 
 For deeper technical documentation and design breakdowns, see my GitHub portfolio:
 👉 https://github.com/mcharafeddinedev/GameDev-Portfolio

@@ -68,7 +68,7 @@ body {
 }
 
 .main-content {
-  background: rgba(5, 10, 5, 0.75) !important;
+  background: rgba(5, 10, 5, 0.92) !important;
   border: 1px solid rgba(0, 200, 100, 0.12) !important;
   border-radius: 4px !important;
   padding: 1.5rem !important;
@@ -574,6 +574,173 @@ body {
 .main-content .studio-logo-note {
   margin-top: 0.35rem;
   font-size: 0.95rem;
+}
+
+.home-cta {
+  margin: 1rem 0 0.4rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid rgba(0, 204, 102, 0.35);
+  border-radius: 4px;
+  background: rgba(0, 40, 16, 0.35);
+  font-family: 'Fira Code', 'Source Code Pro', Consolas, monospace;
+}
+
+.home-cta .cta-sep {
+  color: rgba(160, 190, 160, 0.45);
+  margin: 0 0.35rem;
+}
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 0.6rem 0 0.4rem;
+}
+
+.game-card {
+  display: flex;
+  flex-direction: column;
+  color: inherit !important;
+  text-decoration: none !important;
+  border: 3px solid rgba(0, 200, 100, 0.16);
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.main-content .game-card img,
+.main-content img.shot {
+  display: block;
+  width: 100%;
+  border-radius: 0;
+  border: 0;
+  box-shadow: none !important;
+  margin: 0;
+}
+
+.main-content .game-card img {
+  height: 148px;
+  object-fit: cover;
+}
+
+.main-content img.shot {
+  max-width: 640px;
+  height: auto;
+  border-radius: 8px;
+  border: 3px solid rgba(0, 200, 100, 0.16);
+  margin: 0.7rem 0 0;
+}
+
+.main-content .game-card:hover img,
+.main-content img.shot:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.game-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.7rem 0.75rem 0.85rem;
+}
+
+.game-card-title,
+.role-title {
+  font-family: 'Fira Code', 'Source Code Pro', Consolas, monospace;
+}
+
+.game-card-title {
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.role-title {
+  margin-top: 0.35rem;
+  color: #e7ffe8;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.role-detail {
+  color: rgba(220, 235, 220, 0.95);
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+
+.projects-page .project {
+  margin: 1.5rem 0 0;
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid rgba(170, 196, 170, 0.28);
+}
+
+.projects-page .project + h2 {
+  border-top: 0 !important;
+  margin-top: 1.35rem;
+}
+
+.connect-row {
+  margin: 0.2rem 0 0.4rem;
+}
+
+.main-content img.connect-mark {
+  height: 2.6rem;
+  width: auto;
+  border-radius: 0;
+  box-shadow: none !important;
+}
+
+.main-content img.connect-mark:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.card.frame-overclocked,
+.game-card.frame-overclocked,
+.main-content img.shot.frame-overclocked { border-color: #7fbfc4 !important; }
+.card.frame-access,
+.game-card.frame-access,
+.main-content img.shot.frame-access { border-color: #6ea67a !important; }
+.card.frame-ginger,
+.game-card.frame-ginger,
+.main-content img.shot.frame-ginger { border-color: #b5a37a !important; }
+.card.frame-dread,
+.game-card.frame-dread,
+.main-content img.shot.frame-dread { border-color: #c4a27a !important; }
+.card.frame-unsub,
+.game-card.frame-unsub,
+.main-content img.shot.frame-unsub { border-color: #c2b07a !important; }
+.card.frame-trench,
+.game-card.frame-trench,
+.main-content img.shot.frame-trench { border-color: #c49262 !important; }
+.card.frame-breathe,
+.game-card.frame-breathe,
+.main-content img.shot.frame-breathe { border-color: #8aa8c4 !important; }
+.card.frame-quantum,
+.game-card.frame-quantum,
+.main-content img.shot.frame-quantum { border-color: #6a9e9c !important; }
+.card.frame-tupni,
+.game-card.frame-tupni,
+.main-content img.shot.frame-tupni { border-color: #c48480 !important; }
+.card.frame-void,
+.game-card.frame-void,
+.main-content img.shot.frame-void { border-color: #c48aa0 !important; }
+.card.frame-medieval,
+.game-card.frame-medieval,
+.main-content img.shot.frame-medieval { border-color: #c4b098 !important; }
+.card.frame-miles,
+.game-card.frame-miles,
+.main-content img.shot.frame-miles { border-color: #6f9aa2 !important; }
+.card.frame-ragdoll,
+.game-card.frame-ragdoll,
+.main-content img.shot.frame-ragdoll { border-color: #8eabc4 !important; }
+.card.frame-crimson,
+.game-card.frame-crimson,
+.main-content img.shot.frame-crimson { border-color: #c4847c !important; }
+
+@media (max-width: 800px) {
+  .home-cards { grid-template-columns: 1fr; }
+  .main-content .game-card img { height: 180px; }
 }
 
 /* --- Code blocks & inline code --- */

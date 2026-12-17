@@ -1,6 +1,6 @@
 title: "Gold Leaf Interactive"
-description: "Gold Leaf Interactive — games by Marwan Charafeddine. Unreal and Unity, playable in the browser and on PC."
-tagline: "Gameplay Engineer · Technical Designer"
+description: "Gold Leaf Interactive. Games by Marwan Charafeddine in Unreal and Unity, playable in the browser and on PC."
+tagline: "Game Designer · Technical Design · Gameplay Feel"
 url: "https://goldleafinteractive.com"
 baseurl: ""
 
@@ -45,6 +45,7 @@ exclude:
   - vendor
   - _archive
   - CONTENT_MASTER.md
+  - _preview.html
 
 # Custom SCSS is automatically loaded from _sass/custom/custom.scss
 # No need to specify custom_css when using SCSS override method

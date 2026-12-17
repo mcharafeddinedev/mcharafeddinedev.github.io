@@ -48,3 +48,6 @@ build/
 # Backup files
 *.bak
 *.backup
+
+# Editable resume sources stay outside this repo. Publish PDFs only.
+*.docx

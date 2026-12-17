@@ -7,65 +7,88 @@ nav_order: 1
 
 <div class="home-page" markdown="1">
 
-# Gameplay Engineering · Technical Design · Tooling
+# Game Designer · Technical Design · Gameplay Feel
 
-Hey there! I'm Marwan. I'm currently a solo developer, **Gold Leaf Interactive** is my studio. I design and build games with readable mechanics, replayable loops, and intentional design. I've worked across many different aspects of game development, mostly focused on gameplay programming, level scripting, and in-editor production pipelines.
+Hey there! I'm Marwan, a gameplay-focused designer and solo developer at **Gold Leaf Interactive** in Houston, TX. I design readable mechanics and replayable loops, then build and tune them in <span class="term">Unreal Engine 5</span> and <span class="term">Unity 6</span>.
 
-<span class="term">Unreal Engine 5 (C++ & Blueprints)</span> and <span class="term">Unity 6 (C#)</span> are what I use. Several smaller games are up on [itch.io](https://goldleafinteractive.itch.io), and a larger one is on the way to Steam.
+I'm open to junior and associate roles in game design, technical design, design and functional QA, and production. I can spot when something feels off, not necessarily broken, just off, and that's where most of my polish work starts.
 
-I've played games for a long time. That experience mostly factors in when I'm playtesting on my own, when something feels off but not necessarily wrong. This helps me polish and refine features and systems in a specific way, having experienced and understood games as a player over many years.
+<p class="home-cta">
+  <a href="resume#design">Design Resume</a>
+  <span class="cta-sep" aria-hidden="true">·</span>
+  <a href="resume#qa">QA and Production Resume</a>
+  <span class="cta-sep" aria-hidden="true">·</span>
+  <a href="projects">Projects</a>
+  <span class="cta-sep" aria-hidden="true">·</span>
+  <a href="work-history">Experience</a>
+</p>
 
 ---
 
-## What I'm Building
+## In Development
 
-Since graduating, most of my time has gone into a wave survival FPS in Unreal Engine 5.5 (C++). It's in private beta. It will come to Steam under **Gold Leaf Interactive** when there's something public to show.
+- Unannounced Round-Based Zombies FPS · Unreal Engine 5.5 · Private playtests
+- Unannounced Sci-Fi Job & Automation Sim · In development
+- Unannounced Medieval Fantasy Shop Sim · In development
 
-- **Play in browser:** [Access Granted](https://goldleafinteractive.itch.io/access-granted) · [Dread & Breakfast](https://goldleafinteractive.itch.io/dread-and-breakfast) · [Trenchglow](https://goldleafinteractive.itch.io/trenchglow) · [UNSUB](https://goldleafinteractive.itch.io/unsub) · [BREATHE Arcade](https://goldleafinteractive.itch.io/breathe-arcade)
+More details when each game is announced.
 
 ---
 
 ## Featured Work
 
-<p align="center">
-  <a href="https://goldleafinteractive.itch.io/access-granted" target="_blank" rel="noopener noreferrer">
-    <img src="/assets/images/access-granted.png"
-         alt="Access Granted. Click the image to play it on itch.io."
-         style="max-width: 560px; width: 100%; border-radius: 8px;">
-  </a>
-</p>
+<div class="home-cards">
 
-<p align="center" style="margin-top: 0.5rem; font-size: 0.95rem;">
-A Unity 6 browser game. Brick-breaker plus reactive typing challenges. Click the image to play it on itch.io.
-</p>
+<a class="game-card frame-overclocked" href="https://goldleafinteractive.itch.io/overclocked-ddm">
+  <img src="/assets/images/overclocked-data-dash-max.png" alt="OVERCLOCKED: Data Dash MAX">
+  <span class="game-card-body">
+    <span class="game-card-title">OVERCLOCKED: Data Dash MAX</span>
+    <span class="role-title">Solo Developer</span>
+    <span class="role-detail">Design, C++ and Blueprints, build, and publishing for PC and an arcade cabinet. Art sourced or purchased.</span>
+  </span>
+</a>
 
-<p align="center">
-  <a href="projects">View all projects →</a>
-</p>
+<a class="game-card frame-access" href="https://goldleafinteractive.itch.io/access-granted">
+  <img src="/assets/images/access-granted.png" alt="Access Granted">
+  <span class="game-card-body">
+    <span class="game-card-title">Access Granted</span>
+    <span class="role-title">Solo Developer</span>
+    <span class="role-detail">Design, C# scripting, build, and publishing.</span>
+  </span>
+</a>
 
-<p align="center" class="studio-logo-block">
-  <a href="https://goldleafinteractive.itch.io" target="_blank" rel="noopener noreferrer">
-    <img class="studio-logo-hero" src="/assets/images/gli-neon-logo.png" alt="Gold Leaf Interactive. Click the logo to open Gold Leaf Interactive on itch.io.">
-  </a>
-</p>
+<a class="game-card frame-ginger" href="https://store.steampowered.com/app/3023100/Ginger_Shroom_Journey/">
+  <img src="/assets/images/ginger-shroom-journey.png" alt="Ginger Shroom Journey">
+  <span class="game-card-body">
+    <span class="game-card-title">Ginger Shroom Journey</span>
+    <span class="role-title">Solo Developer</span>
+    <span class="role-detail">Design, C# scripting, UI, sound, levels, and a free Steam release. Art sourced or curated.</span>
+  </span>
+</a>
 
-<p align="center" class="studio-logo-note">Click the logo to open Gold Leaf Interactive on itch.io.</p>
+</div>
+
+<p><a href="projects">View all projects →</a></p>
 
 ---
 
 ## How I Work
 
 - <span class="term">Unreal</span> and <span class="term">Unity</span>.
-- I design gameplay systems & more, build out their features and mechanics in code, then tune parameters in-engine---while playtesting---until the mechanic feels right.
-- Playtests help me decide what stays and what could be built upon. Playtesters provide notes and bug reports for me to intake, and I try to accomodate players as best as I can, while also maintaining my vision and direction for the game(s).
+- I design gameplay systems, build them in C++, Blueprints, or C#, then tune parameters in-engine, while playtesting, until the mechanic feels right.
+- Playtests help me decide what stays and what could be built upon. Playtesters provide notes and bug reports for me to intake, and I try to accommodate players as best as I can, while also maintaining my vision and direction for the game(s).
 
 ---
 
 ## Connect
 
+<p class="connect-row">
+  <a href="https://goldleafinteractive.itch.io"><img class="connect-mark" src="/assets/images/gli-neon-logo.png" alt="Gold Leaf Interactive"></a>
+</p>
+
 - **Itch.io:** [goldleafinteractive.itch.io](https://goldleafinteractive.itch.io)
 - **LinkedIn:** [Marwan Charafeddine](https://www.linkedin.com/in/marwan-charafeddine-213065155)
-- **GitHub:** [mcharafeddinedev](https://github.com/mcharafeddinedev/GameDev-Portfolio)
+- **GitHub:** [GameDev Portfolio](https://github.com/mcharafeddinedev/GameDev-Portfolio)
 
 ---
 
