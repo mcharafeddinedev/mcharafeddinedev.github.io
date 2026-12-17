@@ -681,6 +681,17 @@ body {
   line-height: 1.35;
 }
 
+.in-development {
+  text-align: center;
+  margin: 0.35rem auto 0.75rem;
+  max-width: 42rem;
+}
+
+.main-content .in-development p {
+  margin: 0.35rem 0;
+  text-align: center;
+}
+
 .projects-page .project {
   margin: 1.5rem 0 0;
   padding-bottom: 1.35rem;

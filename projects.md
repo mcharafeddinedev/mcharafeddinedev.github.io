@@ -12,11 +12,17 @@ nav_order: 2
 
 ## In Development
 
-- Unannounced Round-Based Zombies FPS · Unreal Engine 5.5 · Private playtests
-- Unannounced Sci-Fi Job & Automation Sim · In development
-- Unannounced Medieval Fantasy Shop Sim · In development
+<div class="in-development" markdown="1">
+
+Unannounced Round-Based Zombies FPS · Unreal Engine 5.5 · Private playtests
+
+Unannounced Sci-Fi Job & Automation Sim · In development
+
+Unannounced Medieval Fantasy Shop Sim · In development
 
 More details when each game is announced.
+
+</div>
 
 ---
 
