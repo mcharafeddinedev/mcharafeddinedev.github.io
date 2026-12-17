@@ -105,5 +105,3 @@ Code (C# / C++ / Blueprints-level), design pipelines, technical art, level desig
     <span class="history-date">2017 - 2018</span>
   </div>
 </div>
-
----

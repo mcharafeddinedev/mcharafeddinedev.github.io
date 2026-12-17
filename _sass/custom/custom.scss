@@ -50,8 +50,8 @@ body {
 
 /* Sidebar: floating dark panel */
 .side-bar {
-  background: rgba(5, 10, 5, 0.75) !important;
-  border-right: 1px solid rgba(0, 200, 100, 0.15) !important;
+  background: rgba(5, 10, 5, 0.7) !important;
+  border-right: 1px solid rgba(0, 200, 100, 0.18) !important;
 }
 
 @media (min-width: 50rem) {
@@ -68,9 +68,10 @@ body {
 }
 
 .main-content {
-  background: rgba(5, 10, 5, 0.92) !important;
-  border: 1px solid rgba(0, 200, 100, 0.12) !important;
+  background: rgba(5, 10, 5, 0.86) !important;
+  border: 1px solid rgba(0, 200, 100, 0.16) !important;
   border-radius: 4px !important;
+  box-shadow: 0 0 28px rgba(0, 40, 16, 0.35) !important;
   padding: 1.5rem !important;
   padding-top: 0.75rem !important;
   margin-top: 0.25rem !important;
@@ -248,10 +249,12 @@ body {
 
 .sidebar-screenshot-scroll {
   max-height: calc(100vh - 16rem);
+  overflow-x: hidden;
   overflow-y: auto;
   padding-right: 0.25rem;
   padding-left: 2px;
   padding-bottom: 6px;
+  scrollbar-width: thin;
 }
 
 .sidebar-screenshot-card {
@@ -305,7 +308,7 @@ body {
     0 0 22px rgba(0, 255, 140, 0.35),
     0 0 44px rgba(0, 255, 128, 0.18);
   filter: brightness(1.12) saturate(1.12) contrast(1.04);
-  transform: scale(1.07) translateY(-5px);
+  transform: scale(1.03) translateY(-2px);
 }
 
 .sidebar-screenshot-card:hover::after {
@@ -747,6 +750,18 @@ body {
 .card.frame-crimson,
 .game-card.frame-crimson,
 .main-content img.shot.frame-crimson { border-color: #c4847c !important; }
+.card.frame-harvest,
+.game-card.frame-harvest,
+.main-content img.shot.frame-harvest { border-color: #c4a888 !important; }
+.card.frame-inevitable,
+.game-card.frame-inevitable,
+.main-content img.shot.frame-inevitable { border-color: #a88878 !important; }
+.card.frame-doors,
+.game-card.frame-doors,
+.main-content img.shot.frame-doors { border-color: #a87878 !important; }
+.card.frame-escape,
+.game-card.frame-escape,
+.main-content img.shot.frame-escape { border-color: #b89070 !important; }
 
 @media (max-width: 800px) {
   .home-cards { grid-template-columns: 1fr; }
@@ -970,6 +985,11 @@ body.page-projects .main-content {
 }
 
 /* --- Scrollbar theming (Webkit) --- */
+
+.sidebar-screenshot-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 0;
+}
 
 ::-webkit-scrollbar {
   width: 8px;

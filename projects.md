@@ -20,67 +20,29 @@ More details when each game is announced.
 
 ---
 
-## Featured
+## Projects
 
 <article class="project" markdown="1">
 
-### OVERCLOCKED: Data Dash MAX
-Unreal Engine 5 · C++ & Blueprints · Capstone Project · Released (PC & Arcade Cabinet)
+### UNSUB {#unsub}
+Unity 6 · C# · URP · Brackeys Game Jam 2026.2 · Browser
 
 <p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, C++ and Blueprints, build, and publishing for PC and an arcade cabinet. Art sourced or purchased.</p>
+<p class="role-detail">Design, C# scripting, build, and publishing for a jam. Art sourced or purchased.</p>
 
-An endless runner for PC and an arcade cabinet. Change lanes, grab pickups, and watch the run speed up across six visual themes. The feel was tuned on both the desktop and the cabinet.
+Noir detective game built for Brackeys Game Jam 2026.2.<br>
+Harlan Voss was found dead behind the Blue Lantern Nightclub; you are a new detective at the precinct.<br>
+One full case, about 15 to 20 minutes. You inspect the evidence, catch contradictions, and only get one accusation.
 
 <p align="center">
-  <img class="shot frame-overclocked" src="/assets/images/overclocked-data-dash-max.png" alt="OVERCLOCKED: Data Dash MAX" style="max-width: 600px; width: 100%;">
+  <img class="shot frame-unsub" src="/assets/images/unsub.png" alt="UNSUB main menu: rain on glass and the case title" style="max-width: 600px; width: 100%;">
 </p>
 
 <div class="itch-embed-wrap" style="text-align: center; margin: 1.5rem 0;">
-  <iframe id="itch-embed-overclocked-projects" title="Itch.io: Overclocked DDM" frameborder="0" loading="lazy" src="https://itch.io/embed/4278897?linkback=true&amp;border_width=5&amp;bg_color=000000&amp;fg_color=fffcbc&amp;link_color=46ffd4&amp;border_color=979797" width="552" height="167" class="itch-embed"></iframe>
+  <iframe id="itch-embed-unsub-projects" title="Itch.io: UNSUB" frameborder="0" loading="lazy" src="https://itch.io/embed/4951501?linkback=true&amp;border_width=2&amp;bg_color=120c08&amp;fg_color=e8d9c0&amp;link_color=d4c4a0&amp;border_color=3a2a1c" width="552" height="167" class="itch-embed"></iframe>
 </div>
 
-[Windows build on Itch.io](https://goldleafinteractive.itch.io/overclocked-ddm) · [Patch v1.1.0](https://goldleafinteractive.itch.io/overclocked-ddm/devlog/1379247/v110-patch-notes-overclocked-ddm) · [Trailer](https://www.youtube.com/watch?v=dI9Ctq9LkLs)
-
-</article>
-
-<article class="project" markdown="1">
-
-### Access Granted
-Unity 6 · C# · URP · Released · Browser & Windows
-
-<p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, C# scripting, build, and publishing.</p>
-
-A brick-breaker that stops you to type commands, inside a CRT terminal. Dropping the ball and mistyping are different failures, and the scanlines stay readable while you play.
-
-<p align="center">
-  <img class="shot frame-access" src="/assets/images/access-granted.png" alt="Access Granted CRT-style gameplay" style="max-width: 600px; width: 100%;">
-</p>
-
-<div class="itch-embed-wrap" style="text-align: center; margin: 1.5rem 0;">
-  <iframe id="itch-embed-access-granted-projects" title="Itch.io: Access Granted" frameborder="0" loading="lazy" src="https://itch.io/embed/4475328?linkback=true&amp;border_width=2&amp;bg_color=060d06&amp;fg_color=b9c6e4&amp;link_color=00edd6&amp;border_color=084808" width="552" height="167" class="itch-embed"></iframe>
-</div>
-
-[Play In Browser](https://goldleafinteractive.itch.io/access-granted) · [Patch Notes v2](https://goldleafinteractive.itch.io/access-granted/devlog/1516113/patch-notes-v2)
-
-</article>
-
-<article class="project" markdown="1">
-
-### Ginger Shroom Journey
-Unity · C# · Steam · Released (free)
-
-<p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, C# scripting, UI, sound, levels, and a free Steam release. Art sourced or curated.</p>
-
-A small 2D adventure, free on Steam. I built the systems, UI, sound, and ten levels. Art was sourced or curated.
-
-<p align="center">
-  <img class="shot frame-ginger" src="/assets/images/ginger-shroom-journey.png" alt="Ginger Shroom Journey" style="max-width: 600px; width: 100%;">
-</p>
-
-[Steam (free)](https://store.steampowered.com/app/3023100/Ginger_Shroom_Journey/) · [Trailer](https://www.youtube.com/watch?v=-LGDr3DaUB8)
+[Play In Browser](https://goldleafinteractive.itch.io/unsub) · *Brackeys Game Jam 2026.2*
 
 </article>
 
@@ -108,25 +70,41 @@ A top-down haunting game. Nights get harder, the house reshuffles, and a fright 
 
 <article class="project" markdown="1">
 
-### UNSUB {#unsub}
-Unity 6 · C# · URP · Brackeys Game Jam 2026.2 · Browser
+### I AM INEVITABLE
+Unreal Engine 5 · Blueprints · Chillennium 2026 · Windows
 
 <p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, C# scripting, build, and publishing for a jam. Art sourced or purchased.</p>
+<p class="role-detail">Design, Blueprints, build, and publishing for a jam.</p>
 
-Noir detective game built for Brackeys Game Jam 2026.2.<br>
-Harlan Voss was found dead behind the Blue Lantern Nightclub; you are a new detective at the precinct.<br>
-One full case, about 15 to 20 minutes. You inspect the evidence, catch contradictions, and only get one accusation.
+A 3D platformer jam prototype where you get stronger as you fail. You can run on walls and dash, and the course is built for speedrun attempts.
 
 <p align="center">
-  <img class="shot frame-unsub" src="/assets/images/unsub.png" alt="UNSUB main menu: rain on glass and the case title" style="max-width: 600px; width: 100%;">
+  <img class="shot frame-inevitable" src="/assets/images/i-am-inevitable.png" alt="I AM INEVITABLE" style="max-width: 600px; width: 100%;">
+</p>
+
+[View on Itch.io](https://goldleafinteractive.itch.io/i-am-inevitable) · *Chillennium 2026*
+
+</article>
+
+<article class="project" markdown="1">
+
+### Access Granted
+Unity 6 · C# · URP · Released · Browser & Windows
+
+<p class="role-title">Solo Developer</p>
+<p class="role-detail">Design, C# scripting, build, and publishing.</p>
+
+A brick-breaker that stops you to type commands, inside a CRT terminal. Dropping the ball and mistyping are different failures, and the scanlines stay readable while you play.
+
+<p align="center">
+  <img class="shot frame-access" src="/assets/images/access-granted.png" alt="Access Granted CRT-style gameplay" style="max-width: 600px; width: 100%;">
 </p>
 
 <div class="itch-embed-wrap" style="text-align: center; margin: 1.5rem 0;">
-  <iframe id="itch-embed-unsub-projects" title="Itch.io: UNSUB" frameborder="0" loading="lazy" src="https://itch.io/embed/4951501?linkback=true&amp;border_width=2&amp;bg_color=120c08&amp;fg_color=e8d9c0&amp;link_color=d4c4a0&amp;border_color=3a2a1c" width="552" height="167" class="itch-embed"></iframe>
+  <iframe id="itch-embed-access-granted-projects" title="Itch.io: Access Granted" frameborder="0" loading="lazy" src="https://itch.io/embed/4475328?linkback=true&amp;border_width=2&amp;bg_color=060d06&amp;fg_color=b9c6e4&amp;link_color=00edd6&amp;border_color=084808" width="552" height="167" class="itch-embed"></iframe>
 </div>
 
-[Play In Browser](https://goldleafinteractive.itch.io/unsub) · *Brackeys Game Jam 2026.2*
+[Play In Browser](https://goldleafinteractive.itch.io/access-granted) · [Patch Notes v2](https://goldleafinteractive.itch.io/access-granted/devlog/1516113/patch-notes-v2)
 
 </article>
 
@@ -176,6 +154,28 @@ Five small games you play with your breath. A custom fan, a USB mic, or the keyb
 
 <article class="project" markdown="1">
 
+### OVERCLOCKED: Data Dash MAX
+Unreal Engine 5 · C++ & Blueprints · Capstone Project · Released (PC & Arcade Cabinet)
+
+<p class="role-title">Solo Developer</p>
+<p class="role-detail">Design, C++ and Blueprints, build, and publishing for PC and an arcade cabinet. Art sourced or purchased.</p>
+
+An endless runner for PC and an arcade cabinet. Change lanes, grab pickups, and watch the run speed up across six visual themes. The feel was tuned on both the desktop and the cabinet.
+
+<p align="center">
+  <img class="shot frame-overclocked" src="/assets/images/overclocked-data-dash-max.png" alt="OVERCLOCKED: Data Dash MAX" style="max-width: 600px; width: 100%;">
+</p>
+
+<div class="itch-embed-wrap" style="text-align: center; margin: 1.5rem 0;">
+  <iframe id="itch-embed-overclocked-projects" title="Itch.io: Overclocked DDM" frameborder="0" loading="lazy" src="https://itch.io/embed/4278897?linkback=true&amp;border_width=5&amp;bg_color=000000&amp;fg_color=fffcbc&amp;link_color=46ffd4&amp;border_color=979797" width="552" height="167" class="itch-embed"></iframe>
+</div>
+
+[Windows build on Itch.io](https://goldleafinteractive.itch.io/overclocked-ddm) · [Patch v1.1.0](https://goldleafinteractive.itch.io/overclocked-ddm/devlog/1379247/v110-patch-notes-overclocked-ddm) · [Trailer](https://www.youtube.com/watch?v=dI9Ctq9LkLs)
+
+</article>
+
+<article class="project" markdown="1">
+
 ### Quantum Tether
 Unity · C# · Texas Game Jam 2025 (EGaDs, UT Austin)
 
@@ -189,6 +189,60 @@ Endless roguelike sidescroller made in a weekend: swing on stars and asteroids w
 </p>
 
 [View on Itch.io](https://goldleafinteractive.itch.io/quantum-tether) · [Trailer](https://www.youtube.com/watch?v=RNs4yKPhfGM)
+
+</article>
+
+<article class="project" markdown="1">
+
+### Ragdoll Plainly Perilous
+Unreal Engine 5 · Blueprints · Chillenium 2025
+
+<p class="role-title">Solo Developer</p>
+<p class="role-detail">Design, Blueprints, build, and publishing for a jam.</p>
+
+You play as a ragdoll. Made for Chillenium 2025, after the old flash game *Ragdoll Avalanche 2*.
+
+<p align="center">
+  <img class="shot frame-ragdoll" src="/assets/images/ragdoll-plainly-perilous.png" alt="Ragdoll Plainly Perilous" style="max-width: 600px; width: 100%;">
+</p>
+
+[View on Itch.io](https://goldleafinteractive.itch.io/ragdoll-plainly-perilous) · [Demo](https://www.youtube.com/watch?v=GfrDt166KZI)
+
+</article>
+
+<article class="project" markdown="1">
+
+### Ginger Shroom Journey
+Unity · C# · Steam · Released (free)
+
+<p class="role-title">Solo Developer</p>
+<p class="role-detail">Design, C# scripting, UI, sound, levels, and a free Steam release. Art sourced or curated.</p>
+
+A small 2D adventure, free on Steam. I built the systems, UI, sound, and ten levels. Art was sourced or curated.
+
+<p align="center">
+  <img class="shot frame-ginger" src="/assets/images/ginger-shroom-journey.png" alt="Ginger Shroom Journey" style="max-width: 600px; width: 100%;">
+</p>
+
+[Steam (free)](https://store.steampowered.com/app/3023100/Ginger_Shroom_Journey/) · [Trailer](https://www.youtube.com/watch?v=-LGDr3DaUB8)
+
+</article>
+
+<article class="project" markdown="1">
+
+### One More Harvest
+Unity · C# · Mini Jam 221: Autumn · Browser
+
+<p class="role-title">Solo Developer</p>
+<p class="role-detail">Design, C# scripting, build, and publishing for a jam. Kenney assets.</p>
+
+A short autumn farm jam about staying warm. By day you plant, water, and finish chores. By night you protect the harvest from the cold.
+
+<p align="center">
+  <img class="shot frame-harvest" src="/assets/images/one-more-harvest.png" alt="One More Harvest" style="max-width: 600px; width: 100%;">
+</p>
+
+[Play In Browser](https://goldleafinteractive.itch.io/one-more-harvest) · *Mini Jam 221: Autumn*
 
 </article>
 
@@ -210,8 +264,6 @@ A third-person fantasy action adventure, and one of my first games.
 
 </article>
 
-## Earlier Prototypes & Jams
-
 <article class="project" markdown="1">
 
 ### Void Knights
@@ -232,19 +284,19 @@ A *Persona*-inspired prototype with two realms.
 
 <article class="project" markdown="1">
 
-### Medieval Shop Game
-C++ · Windows · Prototype
+### Crimson Eclipse
+Unreal Engine 5 · Blueprints · Prototype
 
-<p class="role-title">Solo Developer</p>
-<p class="role-detail">Stock, haggling, and branching conversation, written in C++.</p>
+<p class="role-title">Developer</p>
+<p class="role-detail">Full production except the art. Artist teammates.</p>
 
-An ASCII shop: stock the shelves, haggle, and talk your way through branching conversations. A class project.
+Side-scrolling horror.
 
 <p align="center">
-  <img class="shot frame-medieval" src="/assets/images/medieval-shop-game.png" alt="Medieval Shop Game" style="max-width: 600px; width: 100%;">
+  <img class="shot frame-crimson" src="/assets/images/crimson-eclipse.png" alt="Crimson Eclipse" style="max-width: 600px; width: 100%;">
 </p>
 
-[View on Itch.io](https://goldleafinteractive.itch.io/medieval-shop-game)
+[View on Itch.io](https://goldleafinteractive.itch.io/crimson-eclipse) · [Demo](https://www.youtube.com/watch?v=R7KG3vuqHx4)
 
 </article>
 
@@ -269,47 +321,56 @@ A top-down oceanic shooter.
 
 <article class="project" markdown="1">
 
-### Ragdoll Plainly Perilous
-Unreal Engine 5 · Blueprints · Chillenium 2025
+### Medieval Shop Game
+C++ · Windows · Prototype
 
 <p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, Blueprints, build, and publishing for a jam.</p>
+<p class="role-detail">Stock, haggling, and branching conversation, written in C++.</p>
 
-You play as a ragdoll. Made for Chillenium 2025, after the old flash game *Ragdoll Avalanche 2*.
+An ASCII shop: stock the shelves, haggle, and talk your way through branching conversations. A class project.
 
 <p align="center">
-  <img class="shot frame-ragdoll" src="/assets/images/ragdoll-plainly-perilous.png" alt="Ragdoll Plainly Perilous" style="max-width: 600px; width: 100%;">
+  <img class="shot frame-medieval" src="/assets/images/medieval-shop-game.png" alt="Medieval Shop Game" style="max-width: 600px; width: 100%;">
 </p>
 
-[View on Itch.io](https://goldleafinteractive.itch.io/ragdoll-plainly-perilous) · [Demo](https://www.youtube.com/watch?v=GfrDt166KZI)
+[View on Itch.io](https://goldleafinteractive.itch.io/medieval-shop-game)
 
 </article>
 
 <article class="project" markdown="1">
 
-### Crimson Eclipse
-Unreal Engine 5 · Blueprints · Prototype
+### Doors n' Dice
+Unreal Engine 5 · Blueprints · Prototype · Windows
 
 <p class="role-title">Developer</p>
-<p class="role-detail">Full production except the art. Artist teammates.</p>
+<p class="role-detail">Early team project from school.</p>
 
-Side-scrolling horror.
+A Mario-like 2D precision platformer with an element of chance. Collaborative student team project.
 
 <p align="center">
-  <img class="shot frame-crimson" src="/assets/images/crimson-eclipse.png" alt="Crimson Eclipse" style="max-width: 600px; width: 100%;">
+  <img class="shot frame-doors" src="/assets/images/doors-n-dice.png" alt="Doors n' Dice" style="max-width: 600px; width: 100%;">
 </p>
 
-[View on Itch.io](https://goldleafinteractive.itch.io/crimson-eclipse) · [Demo](https://www.youtube.com/watch?v=R7KG3vuqHx4)
+[View on Itch.io](https://goldleafinteractive.itch.io/doors-n-dice)
 
 </article>
 
-## More
+<article class="project" markdown="1">
 
-- [I AM INEVITABLE](https://goldleafinteractive.itch.io/i-am-inevitable) (UE5 · Chillennium '26). Solo Developer. You get stronger as you fail, and you can run on walls and dash.
-- [Doors n' Dice](https://goldleafinteractive.itch.io/doors-n-dice). Developer. Early team project from school.
-- [Escape Control](https://goldleafinteractive.itch.io/escape-control). Developer. Early team project from school.
-- [One More Harvest](https://goldleafinteractive.itch.io/one-more-harvest) (Mini Jam 221: Autumn).
+### Escape Control
+Unreal Engine 5 · Blueprints · Prototype · Windows
 
----
+<p class="role-title">Developer</p>
+<p class="role-detail">Early team project from school.</p>
+
+A fast-paced 2D top-down shooter in a dystopian factory. Collaborative student team project.
+
+<p align="center">
+  <img class="shot frame-escape" src="/assets/images/escape-control.png" alt="Escape Control" style="max-width: 600px; width: 100%;">
+</p>
+
+[View on Itch.io](https://goldleafinteractive.itch.io/escape-control)
+
+</article>
 
 </div>
