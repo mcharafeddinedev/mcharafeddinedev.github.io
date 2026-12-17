@@ -72,6 +72,15 @@ More details when each game is announced.
   </span>
 </a>
 
+<a class="game-card frame-harvest" href="https://goldleafinteractive.itch.io/one-more-harvest">
+  <img src="/assets/images/one-more-harvest.png" alt="One More Harvest">
+  <span class="game-card-body">
+    <span class="game-card-title">One More Harvest</span>
+    <span class="role-title">Solo Developer</span>
+    <span class="role-detail">Design, C# scripting, build, and publishing for a jam. Kenney assets.</span>
+  </span>
+</a>
+
 </div>
 
 <p><a href="projects">View all projects →</a></p>
