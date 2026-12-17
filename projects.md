@@ -30,65 +30,23 @@ More details when each game is announced.
 
 <article class="project" markdown="1">
 
-### UNSUB {#unsub}
-Unity 6 · C# · URP · Brackeys Game Jam 2026.2 · Browser
+### OVERCLOCKED: Data Dash MAX
+Unreal Engine 5 · C++ & Blueprints · Capstone Project · Released (PC & Arcade Cabinet)
 
 <p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, C# scripting, build, and publishing for a jam. Art sourced or purchased.</p>
+<p class="role-detail">Design, C++ and Blueprints, build, and publishing for PC and an arcade cabinet. Art sourced or purchased.</p>
 
-Noir detective game built for Brackeys Game Jam 2026.2.<br>
-Harlan Voss was found dead behind the Blue Lantern Nightclub; you are a new detective at the precinct.<br>
-One full case, about 15 to 20 minutes. You inspect the evidence, catch contradictions, and only get one accusation.
+An endless runner for PC and an arcade cabinet. Change lanes, grab pickups, and watch the run speed up across six visual themes. The feel was tuned on both the desktop and the cabinet.
 
 <p align="center">
-  <img class="shot frame-unsub" src="/assets/images/unsub.png" alt="UNSUB main menu: rain on glass and the case title" style="max-width: 600px; width: 100%;">
+  <img class="shot frame-overclocked" src="/assets/images/overclocked-data-dash-max.png" alt="OVERCLOCKED: Data Dash MAX" style="max-width: 600px; width: 100%;">
 </p>
 
 <div class="itch-embed-wrap" style="text-align: center; margin: 1.5rem 0;">
-  <iframe id="itch-embed-unsub-projects" title="Itch.io: UNSUB" frameborder="0" loading="lazy" src="https://itch.io/embed/4951501?linkback=true&amp;border_width=2&amp;bg_color=120c08&amp;fg_color=e8d9c0&amp;link_color=d4c4a0&amp;border_color=3a2a1c" width="552" height="167" class="itch-embed"></iframe>
+  <iframe id="itch-embed-overclocked-projects" title="Itch.io: Overclocked DDM" frameborder="0" loading="lazy" src="https://itch.io/embed/4278897?linkback=true&amp;border_width=5&amp;bg_color=000000&amp;fg_color=fffcbc&amp;link_color=46ffd4&amp;border_color=979797" width="552" height="167" class="itch-embed"></iframe>
 </div>
 
-[Play In Browser](https://goldleafinteractive.itch.io/unsub) · *Brackeys Game Jam 2026.2*
-
-</article>
-
-<article class="project" markdown="1">
-
-### Dread & Breakfast
-Unity 6 · C# · Mini Jam 208: Inverted · Beta / Post-jam · Browser & Windows
-
-<p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, C# scripting, build, and publishing.</p>
-
-A top-down haunting game. Nights get harder, the house reshuffles, and a fright shop carries your progress between runs.
-
-<p align="center">
-  <img class="shot frame-dread" src="/assets/images/dread-and-breakfast.png" alt="Dread & Breakfast floor plan gameplay" style="max-width: 600px; width: 100%;">
-</p>
-
-<div class="itch-embed-wrap" style="text-align: center; margin: 1.5rem 0;">
-  <iframe id="itch-embed-dread-breakfast" title="Itch.io: Dread & Breakfast" frameborder="0" loading="lazy" src="https://itch.io/embed/4471600?linkback=true&amp;bg_color=000000&amp;fg_color=e6d699&amp;link_color=fa5c5c&amp;border_color=282828" width="552" height="167" class="itch-embed"></iframe>
-</div>
-
-[Play In Browser](https://goldleafinteractive.itch.io/dread-and-breakfast) · Started at *Mini Jam 208: Inverted* (2026) · [Patches](https://goldleafinteractive.itch.io/dread-and-breakfast/devlog/1489095/update-1-fixes-energy-bubbles-deep-freeze) · [v0.9 beta](https://goldleafinteractive.itch.io/dread-and-breakfast/devlog/1501963/patch-notes-v090-beta)
-
-</article>
-
-<article class="project" markdown="1">
-
-### I AM INEVITABLE
-Unreal Engine 5 · Blueprints · Chillennium 2026 · Windows
-
-<p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, Blueprints, build, and publishing for a jam.</p>
-
-A 3D platformer jam prototype where you get stronger as you fail. You can run on walls and dash, and the course is built for speedrun attempts.
-
-<p align="center">
-  <img class="shot frame-inevitable" src="/assets/images/i-am-inevitable.png" alt="I AM INEVITABLE" style="max-width: 600px; width: 100%;">
-</p>
-
-[View on Itch.io](https://goldleafinteractive.itch.io/i-am-inevitable) · *Chillennium 2026*
+[Windows build on Itch.io](https://goldleafinteractive.itch.io/overclocked-ddm) · [Patch v1.1.0](https://goldleafinteractive.itch.io/overclocked-ddm/devlog/1379247/v110-patch-notes-overclocked-ddm) · [Trailer](https://www.youtube.com/watch?v=dI9Ctq9LkLs)
 
 </article>
 
@@ -116,23 +74,41 @@ A brick-breaker that stops you to type commands, inside a CRT terminal. Dropping
 
 <article class="project" markdown="1">
 
-### Trenchglow {#trenchglow}
-Unity (2D URP) · C# · Released · Browser
+### Dread & Breakfast
+Unity 6 · C# · Mini Jam 208: Inverted · Beta / Post-jam · Browser & Windows
 
 <p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, C# scripting, VFX, lighting, build, and publishing.</p>
+<p class="role-detail">Design, C# scripting, build, and publishing.</p>
 
-Deep-sea exploration where sonar is how you see. Playable in the browser, past the tutorial, with more trenches and puzzles.
+A top-down haunting game. Nights get harder, the house reshuffles, and a fright shop carries your progress between runs.
 
 <p align="center">
-  <img class="shot frame-trench" src="/assets/images/trenchglow.png" alt="Trenchglow underwater key art" style="max-width: 600px; width: 100%;">
+  <img class="shot frame-dread" src="/assets/images/dread-and-breakfast.png" alt="Dread & Breakfast floor plan gameplay" style="max-width: 600px; width: 100%;">
 </p>
 
 <div class="itch-embed-wrap" style="text-align: center; margin: 1.5rem 0;">
-  <iframe id="itch-embed-trenchglow" title="Itch.io: Trenchglow" frameborder="0" loading="lazy" src="https://itch.io/embed/4513861?linkback=true&amp;bg_color=0a1628&amp;fg_color=cfe8ff&amp;link_color=f5a524&amp;border_color=1a3d5c" width="552" height="167" class="itch-embed"></iframe>
+  <iframe id="itch-embed-dread-breakfast" title="Itch.io: Dread & Breakfast" frameborder="0" loading="lazy" src="https://itch.io/embed/4471600?linkback=true&amp;bg_color=000000&amp;fg_color=e6d699&amp;link_color=fa5c5c&amp;border_color=282828" width="552" height="167" class="itch-embed"></iframe>
 </div>
 
-[Play In Browser](https://goldleafinteractive.itch.io/trenchglow)
+[Play In Browser](https://goldleafinteractive.itch.io/dread-and-breakfast) · Started at *Mini Jam 208: Inverted* (2026) · [Patches](https://goldleafinteractive.itch.io/dread-and-breakfast/devlog/1489095/update-1-fixes-energy-bubbles-deep-freeze) · [v0.9 beta](https://goldleafinteractive.itch.io/dread-and-breakfast/devlog/1501963/patch-notes-v090-beta)
+
+</article>
+
+<article class="project" markdown="1">
+
+### Ginger Shroom Journey
+Unity · C# · Steam · Released (free)
+
+<p class="role-title">Solo Developer</p>
+<p class="role-detail">Design, C# scripting, UI, sound, levels, and a free Steam release. Art sourced or curated.</p>
+
+A small 2D adventure, free on Steam. I built the systems, UI, sound, and ten levels. Art was sourced or curated.
+
+<p align="center">
+  <img class="shot frame-ginger" src="/assets/images/ginger-shroom-journey.png" alt="Ginger Shroom Journey" style="max-width: 600px; width: 100%;">
+</p>
+
+[Steam (free)](https://store.steampowered.com/app/3023100/Ginger_Shroom_Journey/) · [Trailer](https://www.youtube.com/watch?v=-LGDr3DaUB8)
 
 </article>
 
@@ -160,23 +136,65 @@ Five small games you play with your breath. A custom fan, a USB mic, or the keyb
 
 <article class="project" markdown="1">
 
-### OVERCLOCKED: Data Dash MAX
-Unreal Engine 5 · C++ & Blueprints · Capstone Project · Released (PC & Arcade Cabinet)
+### One More Harvest
+Unity · C# · Mini Jam 221: Autumn · Browser
 
 <p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, C++ and Blueprints, build, and publishing for PC and an arcade cabinet. Art sourced or purchased.</p>
+<p class="role-detail">Design, C# scripting, build, and publishing for a jam. Kenney assets.</p>
 
-An endless runner for PC and an arcade cabinet. Change lanes, grab pickups, and watch the run speed up across six visual themes. The feel was tuned on both the desktop and the cabinet.
+A short autumn farm jam about staying warm. By day you plant, water, and finish chores. By night you protect the harvest from the cold.
 
 <p align="center">
-  <img class="shot frame-overclocked" src="/assets/images/overclocked-data-dash-max.png" alt="OVERCLOCKED: Data Dash MAX" style="max-width: 600px; width: 100%;">
+  <img class="shot frame-harvest" src="/assets/images/one-more-harvest.png" alt="One More Harvest" style="max-width: 600px; width: 100%;">
+</p>
+
+[Play In Browser](https://goldleafinteractive.itch.io/one-more-harvest) · *Mini Jam 221: Autumn*
+
+</article>
+
+<article class="project" markdown="1">
+
+### UNSUB {#unsub}
+Unity 6 · C# · URP · Brackeys Game Jam 2026.2 · Browser
+
+<p class="role-title">Solo Developer</p>
+<p class="role-detail">Design, C# scripting, build, and publishing for a jam. Art sourced or purchased.</p>
+
+Noir detective game built for Brackeys Game Jam 2026.2.<br>
+Harlan Voss was found dead behind the Blue Lantern Nightclub; you are a new detective at the precinct.<br>
+One full case, about 15 to 20 minutes. You inspect the evidence, catch contradictions, and only get one accusation.
+
+<p align="center">
+  <img class="shot frame-unsub" src="/assets/images/unsub.png" alt="UNSUB main menu: rain on glass and the case title" style="max-width: 600px; width: 100%;">
 </p>
 
 <div class="itch-embed-wrap" style="text-align: center; margin: 1.5rem 0;">
-  <iframe id="itch-embed-overclocked-projects" title="Itch.io: Overclocked DDM" frameborder="0" loading="lazy" src="https://itch.io/embed/4278897?linkback=true&amp;border_width=5&amp;bg_color=000000&amp;fg_color=fffcbc&amp;link_color=46ffd4&amp;border_color=979797" width="552" height="167" class="itch-embed"></iframe>
+  <iframe id="itch-embed-unsub-projects" title="Itch.io: UNSUB" frameborder="0" loading="lazy" src="https://itch.io/embed/4951501?linkback=true&amp;border_width=2&amp;bg_color=120c08&amp;fg_color=e8d9c0&amp;link_color=d4c4a0&amp;border_color=3a2a1c" width="552" height="167" class="itch-embed"></iframe>
 </div>
 
-[Windows build on Itch.io](https://goldleafinteractive.itch.io/overclocked-ddm) · [Patch v1.1.0](https://goldleafinteractive.itch.io/overclocked-ddm/devlog/1379247/v110-patch-notes-overclocked-ddm) · [Trailer](https://www.youtube.com/watch?v=dI9Ctq9LkLs)
+[Play In Browser](https://goldleafinteractive.itch.io/unsub) · *Brackeys Game Jam 2026.2*
+
+</article>
+
+<article class="project" markdown="1">
+
+### Trenchglow {#trenchglow}
+Unity (2D URP) · C# · Released · Browser
+
+<p class="role-title">Solo Developer</p>
+<p class="role-detail">Design, C# scripting, VFX, lighting, build, and publishing.</p>
+
+Deep-sea exploration where sonar is how you see. Playable in the browser, past the tutorial, with more trenches and puzzles.
+
+<p align="center">
+  <img class="shot frame-trench" src="/assets/images/trenchglow.png" alt="Trenchglow underwater key art" style="max-width: 600px; width: 100%;">
+</p>
+
+<div class="itch-embed-wrap" style="text-align: center; margin: 1.5rem 0;">
+  <iframe id="itch-embed-trenchglow" title="Itch.io: Trenchglow" frameborder="0" loading="lazy" src="https://itch.io/embed/4513861?linkback=true&amp;bg_color=0a1628&amp;fg_color=cfe8ff&amp;link_color=f5a524&amp;border_color=1a3d5c" width="552" height="167" class="itch-embed"></iframe>
+</div>
+
+[Play In Browser](https://goldleafinteractive.itch.io/trenchglow)
 
 </article>
 
@@ -200,6 +218,24 @@ Endless roguelike sidescroller made in a weekend: swing on stars and asteroids w
 
 <article class="project" markdown="1">
 
+### I AM INEVITABLE
+Unreal Engine 5 · Blueprints · Chillennium 2026 · Windows
+
+<p class="role-title">Solo Developer</p>
+<p class="role-detail">Design, Blueprints, build, and publishing for a jam.</p>
+
+A 3D platformer jam prototype where you get stronger as you fail. You can run on walls and dash, and the course is built for speedrun attempts.
+
+<p align="center">
+  <img class="shot frame-inevitable" src="/assets/images/i-am-inevitable.png" alt="I AM INEVITABLE" style="max-width: 600px; width: 100%;">
+</p>
+
+[View on Itch.io](https://goldleafinteractive.itch.io/i-am-inevitable) · *Chillennium 2026*
+
+</article>
+
+<article class="project" markdown="1">
+
 ### Ragdoll Plainly Perilous
 Unreal Engine 5 · Blueprints · Chillenium 2025
 
@@ -213,42 +249,6 @@ You play as a ragdoll. Made for Chillenium 2025, after the old flash game *Ragdo
 </p>
 
 [View on Itch.io](https://goldleafinteractive.itch.io/ragdoll-plainly-perilous) · [Demo](https://www.youtube.com/watch?v=GfrDt166KZI)
-
-</article>
-
-<article class="project" markdown="1">
-
-### Ginger Shroom Journey
-Unity · C# · Steam · Released (free)
-
-<p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, C# scripting, UI, sound, levels, and a free Steam release. Art sourced or curated.</p>
-
-A small 2D adventure, free on Steam. I built the systems, UI, sound, and ten levels. Art was sourced or curated.
-
-<p align="center">
-  <img class="shot frame-ginger" src="/assets/images/ginger-shroom-journey.png" alt="Ginger Shroom Journey" style="max-width: 600px; width: 100%;">
-</p>
-
-[Steam (free)](https://store.steampowered.com/app/3023100/Ginger_Shroom_Journey/) · [Trailer](https://www.youtube.com/watch?v=-LGDr3DaUB8)
-
-</article>
-
-<article class="project" markdown="1">
-
-### One More Harvest
-Unity · C# · Mini Jam 221: Autumn · Browser
-
-<p class="role-title">Solo Developer</p>
-<p class="role-detail">Design, C# scripting, build, and publishing for a jam. Kenney assets.</p>
-
-A short autumn farm jam about staying warm. By day you plant, water, and finish chores. By night you protect the harvest from the cold.
-
-<p align="center">
-  <img class="shot frame-harvest" src="/assets/images/one-more-harvest.png" alt="One More Harvest" style="max-width: 600px; width: 100%;">
-</p>
-
-[Play In Browser](https://goldleafinteractive.itch.io/one-more-harvest) · *Mini Jam 221: Autumn*
 
 </article>
 
