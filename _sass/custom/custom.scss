@@ -239,12 +239,6 @@ body {
   text-transform: uppercase;
 }
 
-.sidebar-screenshot-scroll .sidebar-screenshot-heading {
-  margin-top: 0.85rem;
-  padding-top: 0.65rem;
-  border-top: 1px solid rgba(0, 204, 102, 0.22);
-}
-
 .sidebar-screenshot-note {
   margin: 0 0 0.5rem;
   color: rgba(180, 220, 180, 0.62);
@@ -261,6 +255,29 @@ body {
   padding-left: 2px;
   padding-bottom: 6px;
   scrollbar-width: thin;
+}
+
+.sidebar-screenshot-section {
+  position: relative;
+}
+
+.sidebar-screenshot-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  margin: 0 0 0.15rem;
+  padding: 0.35rem 0 0.4rem;
+  background: linear-gradient(
+    to bottom,
+    rgba(5, 10, 5, 0.98) 0%,
+    rgba(5, 10, 5, 0.96) 70%,
+    rgba(5, 10, 5, 0.88) 100%
+  );
+  border-bottom: 1px solid rgba(0, 204, 102, 0.18);
+}
+
+.sidebar-screenshot-section + .sidebar-screenshot-section .sidebar-screenshot-sticky {
+  margin-top: 0.35rem;
 }
 
 .sidebar-screenshot-card {

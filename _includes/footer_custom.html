@@ -50,26 +50,34 @@
   strip.className = 'sidebar-screenshot-strip';
   strip.setAttribute('aria-label', 'Featured game screenshots');
   strip.innerHTML = `
-    <p class="sidebar-screenshot-heading">Browser Games</p>
-    <p class="sidebar-screenshot-note">Thumbnails link to itch.io.</p>
     <div class="sidebar-screenshot-scroll">
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/access-granted" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/access-granted.png');" aria-label="Access Granted. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/breathe-arcade" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/breathe-arcade.png');" aria-label="BREATHE Arcade. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/one-more-harvest" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/one-more-harvest.png');" aria-label="One More Harvest. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/unsub" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/unsub.png');" aria-label="UNSUB. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/dread-and-breakfast" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/dread-and-breakfast-title.png');" aria-label="Dread and Breakfast. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/trenchglow" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/trenchglow.png');" aria-label="Trenchglow. Links to itch.io."></a>
-      <p class="sidebar-screenshot-heading">More PC Games</p>
-      <p class="sidebar-screenshot-note">Thumbnails link to itch.io.</p>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/overclocked-ddm" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/overclocked-data-dash-max.png');" aria-label="OVERCLOCKED. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/quantum-tether" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/quantum-tether-title.png');" aria-label="Quantum Tether. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/million-miles-deep" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/million-miles-deep-title.png');" aria-label="Million Miles Deep. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/ginger-shroom-journey" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/ginger-shroom-journey-title.png');" aria-label="Ginger Shroom Journey. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/void-knights" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/void-knights.png');" aria-label="Void Knights. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/mysteries-of-tupni" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/mysteries-of-tupni.png');" aria-label="Mysteries of Tupni. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/ragdoll-plainly-perilous" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/ragdoll-plainly-perilous-title.png');" aria-label="Ragdoll Plainly Perilous. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/crimson-eclipse" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/crimson-eclipse-title.png');" aria-label="Crimson Eclipse. Links to itch.io."></a>
-      <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/i-am-inevitable" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/i-am-inevitable.png');" aria-label="I AM INEVITABLE. Links to itch.io."></a>
+      <section class="sidebar-screenshot-section">
+        <div class="sidebar-screenshot-sticky">
+          <p class="sidebar-screenshot-heading">Browser Games</p>
+          <p class="sidebar-screenshot-note">Thumbnails link to itch.io.</p>
+        </div>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/access-granted" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/access-granted.png');" aria-label="Access Granted. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/breathe-arcade" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/breathe-arcade.png');" aria-label="BREATHE Arcade. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/one-more-harvest" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/one-more-harvest.png');" aria-label="One More Harvest. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/unsub" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/unsub.png');" aria-label="UNSUB. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/dread-and-breakfast" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/dread-and-breakfast-title.png');" aria-label="Dread and Breakfast. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/trenchglow" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/trenchglow.png');" aria-label="Trenchglow. Links to itch.io."></a>
+      </section>
+      <section class="sidebar-screenshot-section">
+        <div class="sidebar-screenshot-sticky">
+          <p class="sidebar-screenshot-heading">More PC Games</p>
+          <p class="sidebar-screenshot-note">Thumbnails link to itch.io.</p>
+        </div>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/overclocked-ddm" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/overclocked-data-dash-max.png');" aria-label="OVERCLOCKED. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/quantum-tether" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/quantum-tether-title.png');" aria-label="Quantum Tether. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/million-miles-deep" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/million-miles-deep-title.png');" aria-label="Million Miles Deep. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/ginger-shroom-journey" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/ginger-shroom-journey-title.png');" aria-label="Ginger Shroom Journey. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/void-knights" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/void-knights.png');" aria-label="Void Knights. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/mysteries-of-tupni" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/mysteries-of-tupni.png');" aria-label="Mysteries of Tupni. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/ragdoll-plainly-perilous" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/ragdoll-plainly-perilous-title.png');" aria-label="Ragdoll Plainly Perilous. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/crimson-eclipse" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/crimson-eclipse-title.png');" aria-label="Crimson Eclipse. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/i-am-inevitable" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/i-am-inevitable.png');" aria-label="I AM INEVITABLE. Links to itch.io."></a>
+      </section>
     </div>
   `;
   nav.appendChild(strip);
