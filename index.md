@@ -29,15 +29,6 @@ I'm open to junior and associate roles in game design, technical design, design 
 
 <div class="home-cards">
 
-<a class="game-card frame-overclocked" href="https://goldleafinteractive.itch.io/overclocked-ddm">
-  <img src="/assets/images/overclocked-data-dash-max.png" alt="OVERCLOCKED: Data Dash MAX">
-  <span class="game-card-body">
-    <span class="game-card-title">OVERCLOCKED: Data Dash MAX</span>
-    <span class="role-title">Solo Developer</span>
-    <span class="role-detail">Design, C++ and Blueprints, build, and publishing for PC and an arcade cabinet. Art sourced or purchased.</span>
-  </span>
-</a>
-
 <a class="game-card frame-access" href="https://goldleafinteractive.itch.io/access-granted">
   <img src="/assets/images/access-granted.png" alt="Access Granted">
   <span class="game-card-body">
@@ -47,21 +38,12 @@ I'm open to junior and associate roles in game design, technical design, design 
   </span>
 </a>
 
-<a class="game-card frame-ginger" href="https://store.steampowered.com/app/3023100/Ginger_Shroom_Journey/">
-  <img src="/assets/images/ginger-shroom-journey.png" alt="Ginger Shroom Journey">
+<a class="game-card frame-overclocked" href="https://goldleafinteractive.itch.io/overclocked-ddm">
+  <img src="/assets/images/overclocked-data-dash-max.png" alt="OVERCLOCKED: Data Dash MAX">
   <span class="game-card-body">
-    <span class="game-card-title">Ginger Shroom Journey</span>
+    <span class="game-card-title">OVERCLOCKED: Data Dash MAX</span>
     <span class="role-title">Solo Developer</span>
-    <span class="role-detail">Design, C# scripting, UI, sound, levels, and a free Steam release. Art sourced or curated.</span>
-  </span>
-</a>
-
-<a class="game-card frame-harvest" href="https://goldleafinteractive.itch.io/one-more-harvest">
-  <img src="/assets/images/one-more-harvest.png" alt="One More Harvest">
-  <span class="game-card-body">
-    <span class="game-card-title">One More Harvest</span>
-    <span class="role-title">Solo Developer</span>
-    <span class="role-detail">Design, C# scripting, build, and publishing for a jam. Kenney assets.</span>
+    <span class="role-detail">Design, C++ and Blueprints, build, and publishing for PC and an arcade cabinet. Art sourced or purchased.</span>
   </span>
 </a>
 

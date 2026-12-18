@@ -239,6 +239,12 @@ body {
   text-transform: uppercase;
 }
 
+.sidebar-screenshot-scroll .sidebar-screenshot-heading {
+  margin-top: 0.85rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(0, 204, 102, 0.22);
+}
+
 .sidebar-screenshot-note {
   margin: 0 0 0.5rem;
   color: rgba(180, 220, 180, 0.62);
@@ -585,6 +591,7 @@ body {
   border: 1px solid rgba(0, 204, 102, 0.35);
   border-radius: 4px;
   background: rgba(0, 40, 16, 0.35);
+  text-align: center;
   font-family: 'Fira Code', 'Source Code Pro', Consolas, monospace;
 }
 
@@ -622,7 +629,7 @@ body {
 }
 
 .main-content .game-card img {
-  height: 200px;
+  height: 220px;
   object-fit: cover;
 }
 
