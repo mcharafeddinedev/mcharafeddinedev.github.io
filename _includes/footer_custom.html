@@ -51,18 +51,10 @@
   strip.setAttribute('aria-label', 'Featured game screenshots');
   strip.innerHTML = `
     <div class="sidebar-screenshot-label">
-      <p class="sidebar-screenshot-heading" data-strip-heading>Browser Games</p>
+      <p class="sidebar-screenshot-heading" data-strip-heading>PC Games</p>
       <p class="sidebar-screenshot-note">Thumbnails link to itch.io.</p>
     </div>
     <div class="sidebar-screenshot-scroll">
-      <section class="sidebar-screenshot-section" data-strip-section="browser">
-        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/access-granted" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/access-granted.png');" aria-label="Access Granted. Links to itch.io."></a>
-        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/breathe-arcade" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/breathe-arcade.png');" aria-label="BREATHE Arcade. Links to itch.io."></a>
-        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/one-more-harvest" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/one-more-harvest.png');" aria-label="One More Harvest. Links to itch.io."></a>
-        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/unsub" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/unsub.png');" aria-label="UNSUB. Links to itch.io."></a>
-        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/dread-and-breakfast" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/dread-and-breakfast-title.png');" aria-label="Dread and Breakfast. Links to itch.io."></a>
-        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/trenchglow" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/trenchglow.png');" aria-label="Trenchglow. Links to itch.io."></a>
-      </section>
       <section class="sidebar-screenshot-section" data-strip-section="pc">
         <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/overclocked-ddm" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/overclocked-data-dash-max.png');" aria-label="OVERCLOCKED. Links to itch.io."></a>
         <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/quantum-tether" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/quantum-tether-title.png');" aria-label="Quantum Tether. Links to itch.io."></a>
@@ -74,19 +66,27 @@
         <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/crimson-eclipse" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/crimson-eclipse-title.png');" aria-label="Crimson Eclipse. Links to itch.io."></a>
         <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/i-am-inevitable" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/i-am-inevitable.png');" aria-label="I AM INEVITABLE. Links to itch.io."></a>
       </section>
+      <section class="sidebar-screenshot-section" data-strip-section="browser">
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/access-granted" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/access-granted.png');" aria-label="Access Granted. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/breathe-arcade" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/breathe-arcade.png');" aria-label="BREATHE Arcade. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/one-more-harvest" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/one-more-harvest.png');" aria-label="One More Harvest. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/unsub" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/unsub.png');" aria-label="UNSUB. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/dread-and-breakfast" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/dread-and-breakfast-title.png');" aria-label="Dread and Breakfast. Links to itch.io."></a>
+        <a class="sidebar-screenshot-card" href="https://goldleafinteractive.itch.io/trenchglow" target="_blank" rel="noopener noreferrer" style="background-image: url('/assets/images/trenchglow.png');" aria-label="Trenchglow. Links to itch.io."></a>
+      </section>
     </div>
   `;
   nav.appendChild(strip);
 
   var heading = strip.querySelector('[data-strip-heading]');
   var scroll = strip.querySelector('.sidebar-screenshot-scroll');
-  var pcSection = strip.querySelector('[data-strip-section="pc"]');
-  if (heading && scroll && pcSection) {
+  var browserSection = strip.querySelector('[data-strip-section="browser"]');
+  if (heading && scroll && browserSection) {
     var updateStripLabel = function() {
       var scrollRect = scroll.getBoundingClientRect();
-      var pcRect = pcSection.getBoundingClientRect();
-      var showPc = pcRect.top <= scrollRect.top + 12;
-      heading.textContent = showPc ? 'More PC Games' : 'Browser Games';
+      var browserRect = browserSection.getBoundingClientRect();
+      var showBrowser = browserRect.top <= scrollRect.top + 12;
+      heading.textContent = showBrowser ? 'Browser Games' : 'PC Games';
     };
     scroll.addEventListener('scroll', updateStripLabel, { passive: true });
     updateStripLabel();
