@@ -247,8 +247,18 @@ body {
   text-align: left;
 }
 
+.sidebar-screenshot-label {
+  margin: 0 0 0.35rem;
+  padding: 0 0 0.4rem;
+  border-bottom: 1px solid rgba(0, 204, 102, 0.18);
+}
+
+.sidebar-screenshot-label .sidebar-screenshot-note {
+  margin-bottom: 0;
+}
+
 .sidebar-screenshot-scroll {
-  max-height: calc(100vh - 16rem);
+  max-height: calc(100vh - 18rem);
   overflow-x: hidden;
   overflow-y: auto;
   padding-right: 0.25rem;
@@ -259,25 +269,6 @@ body {
 
 .sidebar-screenshot-section {
   position: relative;
-}
-
-.sidebar-screenshot-sticky {
-  position: sticky;
-  top: 0;
-  z-index: 5;
-  margin: 0 0 0.15rem;
-  padding: 0.35rem 0 0.4rem;
-  background: linear-gradient(
-    to bottom,
-    rgba(5, 10, 5, 0.98) 0%,
-    rgba(5, 10, 5, 0.96) 70%,
-    rgba(5, 10, 5, 0.88) 100%
-  );
-  border-bottom: 1px solid rgba(0, 204, 102, 0.18);
-}
-
-.sidebar-screenshot-section + .sidebar-screenshot-section .sidebar-screenshot-sticky {
-  margin-top: 0.35rem;
 }
 
 .sidebar-screenshot-card {
@@ -602,13 +593,19 @@ body {
   font-size: 0.95rem;
 }
 
-.home-cta {
-  margin: 1rem 0 0.4rem;
+.home-cta,
+.main-content .home-page .home-cta {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center !important;
+  align-items: center;
+  gap: 0.15rem 0;
+  margin: 1rem auto 0.4rem !important;
   padding: 0.7rem 0.85rem;
   border: 1px solid rgba(0, 204, 102, 0.35);
   border-radius: 4px;
   background: rgba(0, 40, 16, 0.35);
-  text-align: center;
+  text-align: center !important;
   font-family: 'Fira Code', 'Source Code Pro', Consolas, monospace;
 }
 

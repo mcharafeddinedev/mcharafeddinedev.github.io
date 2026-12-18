@@ -13,7 +13,7 @@ Hey there! I'm Marwan, a gameplay-focused designer and solo developer at **Gold 
 
 I'm open to junior and associate roles in game design, technical design, design and functional QA, and production. I can spot when something feels off, not necessarily broken, just off, and that's where most of my polish work starts.
 
-<p class="home-cta">
+<div class="home-cta">
   <a href="resume#design">Design Resume</a>
   <span class="cta-sep" aria-hidden="true">·</span>
   <a href="resume#qa">QA and Production Resume</a>
@@ -21,7 +21,7 @@ I'm open to junior and associate roles in game design, technical design, design 
   <a href="projects">Projects</a>
   <span class="cta-sep" aria-hidden="true">·</span>
   <a href="work-history">Experience</a>
-</p>
+</div>
 
 ---
 
