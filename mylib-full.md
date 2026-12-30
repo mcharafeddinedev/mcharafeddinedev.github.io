@@ -1,6 +1,6 @@
 ---
 title: Complete Game Library
-description: "Full archive of games that have shaped my design instincts."
+description: "Full archive of games that shaped my taste, grouped by worlds, shooters, co-op, and play."
 nav_exclude: true
 permalink: /mylib-full/
 ---
@@ -11,15 +11,12 @@ For a shorter curated view, see [Games That Shaped Me](mylib).
 
 Some I only spent a few hours with, others took 50, 500, or even thousands of hours. I also spent some time in amateur / semi-pro FPS tournaments.
 
-This is just the library I could pull together for now. Each game here left enough of an impression to belong and all of that player experience feeds back into how I think about making games.
+This is the library I could pull together for now. Each game here left enough of an impression to belong. The groups follow the same ideas as the short page, with extra archive sections for sports, fighters, MMOs, and smaller catalogs.
 
 ---
 
-## Nintendo Systems (NES through Switch family handhelds)
+## Worlds, adventure, and exploration
 
-Titles below are grouped by platform **family**.
-
-### Action-Adventure / RPG
 - The Legend of Zelda: A Link to the Past
 - The Legend of Zelda: Ocarina of Time
 - The Legend of Zelda: Majora's Mask
@@ -28,160 +25,143 @@ Titles below are grouped by platform **family**.
 - The Legend of Zelda: Breath of the Wild
 - Metroid Fusion
 - Metroid Prime
-- Castlevania: Symphony of the Night
-- Pokémon Red / Blue / Yellow / Gold / Silver / Crystal
-- Pokémon Ruby / Sapphire / Emerald / FireRed / LeafGreen
-- Luigi's Mansion 
-- Animal Crossing
-- Stardew Valley
-
-
-### Platformers / Party / Racing
-- Super Mario 64 / Sunshine / Galaxy
-- Donkey Kong Country
-- Donkey Kong 64
-- Kirby's Nightmare in Dream Land 
-- Kirby Air Ride
-- Yoshi's Story
-- Star Fox 64 / Adventures 
-- Mario Kart 64 / Double Dash 
-- Mario Party 
-- Super Smash Bros. 64 / Melee / Brawl / Ultimate
-- Rare Replay Banjo-Kazooie / Banjo-Tooie
-- Spyro Franchise
-- Rayman Legends / Revolution
-- Conker's Bad Fur Day
-
-### Licensed / Kids / Adaptations / Misc
-- Lego Star Wars / Complete Saga / The Skywalker Saga
-- Spider-Man 2 (GC/PS2 ports)
-- Harry Potter Franchise Games
-- GoldenEye 007
-- King Kong 
-- Avatar: The Last Airbender 
-- Tony Hawk's Pro Skater
-- Tony Hawk's Underground
-- F-Zero X / GX
-- 1080° Avalanche
-- Wii Sports 
-
-### Handheld / Game Boy / DS odds and ends
-- Pokémon Stadium
-- Pokémon Snap
-- Super Mario Land / Wario Land
-- WarioWare
-- Nintendogs
-- Brain Age
-
-### GameCube / Wii staples
 - Metroid Prime 2: Echoes
-- Resident Evil 4
-- The Simpsons: Hit & Run
-
-## Sony Systems (PlayStation family)
-
-### Action-adventure, RPG & spectacle character games
-
-- God of War (2005) / II / (2018) / Ragnarök
+- Castlevania: Symphony of the Night
 - Shadow of the Colossus
-- MediEvil: Resurrection
-- Spider-Man / 2 / 3 / Shattered Dimensions
-- Marvel's Spider-Man / Miles Morales / Spider-Man 2 (PS5)
-- Final Fantasy VII / X / VII Remake / Rebirth
-- Final Fantasy Tactics (PS1 / PSP)
-- Kingdom Hearts / II / III
+- Fable / II / III / Anniversary
+- The Elder Scrolls III: Morrowind / IV: Oblivion / V: Skyrim
+- Fallout 3 / New Vegas / 4 / 76
+- Starfield
+- Super Mario 64 / Sunshine / Galaxy
+- Assassin's Creed anthology
+- Red Dead Redemption I, II, and Online
+- Grand Theft Auto III through GTA V, and Online
+- Uncharted 1–4 / Lost Legacy / Collection
 - Horizon Zero Dawn / Forbidden West
 - Ghost of Tsushima / Director's Cut
-- Uncharted 1–4 / Lost Legacy / Collection
-- Sly Cooper trilogy
-- Metal Gear Solid 
-- Days Gone
-- Detroit: Become Human
-
-### Playstation Shooters
-
-- Killzone
-- Resistance: Fall of Man 
-- SOCOM
-- Tom Clancy's Splinter Cell / Rainbow Six / Ghost Recon
-
-### Fighters, rhythm & racers
-
-- Tekken 3 / 4 
-- Street Fighter IV
-- Mortal Kombat X 
-- SoulCalibur IV
-- Guitar Heros / Rock Band 
-- LittleBigPlanet
-- Need for Speed
-
-### PS2 / PS3 action and licensed staples
-- Ratchet & Clank series
-- Jak and Daxter series
-- Prince of Persia: The Sands of Time
-- Devil May Cry 1 / 3
-- Onimusha
+- Tomb Raider
+- Far Cry III / IV / V
+- Watch Dogs / Watch Dogs 2
+- Saints Row 2
+- Mafia / Mafia II
+- Outer Wilds
+- The Outer Worlds
+- Crimson Desert
+- No Man's Sky
+- Kingdom Hearts / II / III / Chain of Memories
 - Okami
-- Kingdom Hearts: Chain of Memories
-- Dragon Ball Z: Budokai
-- Naruto: Ultimate Ninja
+- Sly Cooper trilogy
+- Jak and Daxter series
+- Ratchet & Clank series
+- Banjo-Kazooie / Banjo-Tooie
+- Banjo-Kazooie: Nuts & Bolts
+- Donkey Kong 64
+- Star Fox 64 / Adventures
+- Luigi's Mansion
+- MediEvil: Resurrection
+- Spyro
+- Rayman Legends / Revolution
+- Ori and the Blind Forest
+- Kena: Bridge of Spirits
+- Hogwarts Legacy
+- Days Gone
+- Sunset Overdrive
+- Crackdown / Crackdown 2
+- Prototype / Prototype 2
 - Bully
 - Destroy All Humans!
+- The Simpsons: Hit & Run
+- SpongeBob SquarePants: Battle for Bikini Bottom / The Cosmic Shake
+- Lego Star Wars / Complete Saga / The Skywalker Saga
+- Harry Potter franchise games
+- King Kong
+- Avatar: The Last Airbender
+- Spider-Man / 2 / 3 / Shattered Dimensions
+- Marvel's Spider-Man / Miles Morales / Spider-Man 2
+- Batman: Arkham Asylum
+- Middle-earth: Shadow of Mordor / War
+- Shadow Man / Remastered
+- Darksiders / Darksiders II
+- Prince of Persia: The Sands of Time
+- Mirror's Edge
+- A Short Hike
+- Ancestors: The Humankind Odyssey
+
+## Immersive sims, atmosphere, and player agency
+
+- BioShock / BioShock 2 / Infinite
+- Dishonored / II / Death of the Outsider
+- Deus Ex: Human Revolution / Mankind Divided
+- Thief: Deadly Shadows
+- Prey (2006)
+- Control
+- Metal Gear Solid
+- Metal Gear & Metal Gear 2: Solid Snake
+- Metal Gear Solid Master Collection
+- Metal Gear Solid Delta: Snake Eater
+- HITMAN World of Assassination
+- Splinter Cell
+- Vampire: The Masquerade – Bloodlines
+- Dark Messiah of Might and Magic
+- The Forgotten City
+- Detroit: Become Human
+- L.A. Noire
+- Sherlock Holmes Chapter One
+- Quantum Break
+
+## Shooters, feel, and competition
+
+- The Call of Duty series, from the original game onward
+- Halo: CE / 2 / 3 / ODST / Reach / 4 / 5 / Infinite
+- Counter-Strike: Source / Global Offensive / Counter-Strike 2
+- Apex Legends
+- Titanfall / Titanfall 2
+- Rainbow Six / Rainbow Six Siege
+- Half-Life / Half-Life 2
+- Black Mesa
+- GoldenEye 007
+- Perfect Dark Zero
+- Battlefield series, including 1942, Battlefield 1 / 4 / V / 2042 / 6, Bad Company 1 / 2, and Hardline
+- Destiny / Destiny 2
+- Valorant
+- Overwatch / Overwatch 2
+- Paladins
+- Marvel Rivals
+- Deadlock
+- Team Fortress 2
+- Gears of War 1–5
+- Killzone
+- Resistance: Fall of Man
+- SOCOM
 - TimeSplitters 2 / Future Perfect
 - Black
-
-## Microsoft Systems (Xbox family)
-
-### Xbox / Xbox 360 / Xbox One
-- Halo: CE / 2 / 3 / ODST / Reach / 4 / 5 / Infinite
-- Halo Wars
-- Gears of War 1–5
-- Fable / II / Anniversary
-- Microsoft Flight Simulator
-- Sunset Overdrive
-- Crackdown
-- State of Decay / 2
-- The Outer Worlds
-- Ori and the Blind Forest
-- Fable III
-- Perfect Dark Zero
-- Lost Odyssey
-- Viva Piñata
-- Banjo-Kazooie: Nuts & Bolts
-- Crackdown 2
-- Dead Rising / Dead Rising 2
-- Army of Two
-- Lost Planet / Lost Planet 2
-- Prototype / Prototype 2
-- Mirror's Edge
-- Prey (2006)
-- BioShock 2 / Infinite
+- Crysis trilogy
+- Wolfenstein 3D
+- Wolfenstein reboots
+- Metro continuity, including Metro Exodus
+- Borderlands
+- Warframe
+- The Division / The Division 2
 - Homefront
 - Medal of Honor
 - Spec Ops: The Line
-- L.A. Noire
-- Skate / Skate 2 / Skate 3
-- Burnout Paradise
-- Midnight Club: Los Angeles
+- Star Wars Battlefront II
+- Warhammer 40K: Space Marine / Space Marine 2
+- Warhammer 40K: Boltgun
+- Duke Nukem
+- DUSK
+- CULTIC
+- HROT
+- POSTAL 2
+- Severed Steel
+- Trepang2
+- Splitgate
+- THE FINALS
+- FragPunk
+- Spectre Divide
+- Super Smash Bros. 64 / Melee / Brawl / Ultimate
 
-### Xbox Live Arcade & Xbox-era digital classics
-
-- Geometry Wars: Retro Evolved
-- Crimson Skies: High Road to Revenge
-- Toy Soldiers
-
-### Bethesda & modern id shooters
-
-- Fallout 3 / New Vegas / 4 / 76
-- The Elder Scrolls III / IV / V / Online
-- Starfield
-- Wolfenstein (classic and reboot)
-
----
-
-## Cross-platform (PC · PlayStation · Xbox)
-
-### Souls-style / Monster
+## Combat that asks for mastery
 
 - Dark Souls: Remastered / II / III
 - Elden Ring / Nightreign
@@ -194,265 +174,133 @@ Titles below are grouped by platform **family**.
 - Lords of the Fallen
 - No Rest for the Wicked
 - Tainted Grail: The Fall of Avalon
-
-### Blockbuster · stealth  · remakes
-
-- Cyberpunk 2077
-- The Witcher III: Wild Hunt
-- Mass Effect trilogy / Andromeda / Legendary Edition
-- Quantum Break
-- Control
-- Resident Evil 4 / 5 / 7: Biohazard / Village
-- Batman: Arkham Asylum
-- Hogwarts Legacy
-- Devil May Cry anthology
-- Star Wars Jedi: Fallen Order / Survivor
-- Grand Theft Auto III → GTA V, Online
-- Red Dead Redemption I, II, and Online
-- Assassin's Creed anthology (Unity / Odyssey / Valhalla / Mirage / Shadows)
-- Watch Dogs & Watch Dogs 2
-- Saints Row 2
-- Mafia staples (I · II)
-- Middle-earth: Shadow of Mordor / War
-- Far Cry arcs (III · IV · V)
-- Tomb Raider
-- Darksiders / Darksiders II
-- Lollipop Chainsaw
-- South Park: The Stick of Truth / The Fractured But Whole
-- Ancestors: The Humankind Odyssey
-- Dying Light 2
-- Final Fantasy VII Remake Intergrade
-- HITMAN World of Assassination
-- Kena: Bridge of Spirits
-- Like a Dragon Gaiden: The Man Who Erased His Name
-- Marvel Rivals
-- Metal Gear & Metal Gear 2: Solid Snake
-- Metal Gear Solid Master Collection
-- Metal Gear Solid Delta: Snake Eater
+- God of War (2005) / II / (2018) / Ragnarök
+- Devil May Cry 1 / 3 / anthology
+- Metal Gear Rising: Revengeance
+- Onimusha
 - NieR:Automata
-- Shadow Man / Remastered
-- Sherlock Holmes Chapter One
-- SpongeBob SquarePants: Battle for Bikini Bottom / The Cosmic Shake
-- Star Wars Battlefront II
+- Star Wars Jedi: Fallen Order / Survivor
 - Star Wars Jedi Power Battles
-- Stubbs the Zombie in Rebel Without a Pulse
-- The Precinct
-- Warhammer 40K: Space Marine / Space Marine 2
-
-### Tactical shooters · arena · extraction
-- ARC Raiders
-- Battlefield 1942 to now, including Battlefield 1 / 4 / V / 2042 / 6, Bad Company 1 / 2, Hardline, etc.
-- The Call of Duty continuum
-- Destiny / Destiny 2
-- Titanfall / Titanfall 2
-- Apex Legends
-- Valorant
-- Overwatch / Overwatch 2
-- Rainbow Six Siege
-- Paladins
-- Warframe
-- The Division / The Division 2
-- Borderlands
-- Crysis trilogy
-- Wolfenstein reboots
-- Metro continuity, including Metro Exodus
-- Left 4 Dead / Left 4 Dead 2
-- Back 4 Blood
-- Helldivers 2
-- Outriders
-- Payday 2 / Payday 3
-- Escape from Tarkov & EFT Arena
-- BattleBit Remastered
-- Bodycam
-- Caliber
-- CULTIC
-- Deadlock
-- Deadside
-- Delta Force
-- DUSK
-- THE FINALS
-- FragPunk
-- GROUND BRANCH
-- Hired Ops
-- Operation: Harsh Doorstop
-- PlanetSide 2
-- Ring of Elysium
-- Rising Storm 2: Vietnam
-- SCP: 5K
-- SCP: Secret Laboratory
-- Shatterline
-- Six Days in Fallujah
-- Sniper Elite 5
-- Spectre Divide
-- Splitgate
-- STALCRAFT: X
-- S.T.A.L.K.E.R.: Shadow of Chernobyl / Clear Sky / Call of Pripyat / S.T.A.L.K.E.R. 2: Heart of Chornobyl
-- Trepang2
-- Warface
-- World War 3
-
-### Co-op sandboxes · live service games 
-
-- Sea of Thieves
-- Deep Rock Galactic
-- GTFO
-- Warhammer: Vermintide / Darktide
-- Fortnite seasons
-- Among Us
-- Fall Guys
-- Phasmophobia
-- Lethal Company
-- Valheim
-- ARK: Survival Evolved
-- No Man's Sky
-- Sons of the Forest
-- DayZ
-- PUBG: Battlegrounds
-- The Culling
-- Project Zomboid
-- Elder Scrolls Online
-- Lost Ark
-- New World
-- Diablo II / IV
-- Castle Crashers
-- Overcooked
-- Ultimate Chicken Horse
-- Worms
-- Boomerang Fu
-- Backrooms: Escape Together
-- Content Warning
-- Crab Game
-- Dark and Darker
-- Friday the 13th: The Game
-- Green Hell
-- It Takes Two
-- King of Crabs
-- Liar's Bar
-- Palworld
-- R.E.P.O.
-- RV There Yet?
-- Schedule I
-- SCUM
-- Totally Accurate Battlegrounds
-
-### Racing / sports / vehicle games
-- Forza Horizon
-- Rocket League
-- Skate / Skate 2 / Skate 3 / skate.
-- FIFA (some)
-- Madden NFL (some)
-
-### MOBAs / platform fighters
-- League of Legends / Dota 2
-- Multiversus
-- Smite
-
-### Survival-horror cousins
-
-- Dead Space anthology & remake
-- Amnesia series
-- Outlast / Outlast II
-- No More Room in Hell 2
-- Dead Frontier 2
-- Detention
-- Dreadmyst
-- The Forever Winter
-- The Long Dark
-- SIGNALIS
-- The Sinking City
-- Transience
-
----
-
-## PC (Windows & Mac / Linux)
-
-### MMOs / Online RPGs
-- World of Warcraft
-- RuneScape / Old School RuneScape
-- Star Wars: The Old Republic
-- Club Penguin / ToonTown Online
-- AdventureQuest
-- The Lord of the Rings Online
-- TERA
-- Realm of the Mad God Exalt
-
-### Medieval Slashers & Action Combat
-
+- Kingdom Come: Deliverance / II
+- For Honor
 - Chivalry: Medieval Warfare / Chivalry 2
 - Mordhau
-- For Honor
-- Mount & Blade: Bannerlord
-- Kingdom Come: Deliverance / II
 - Hellish Quart
 - Half-Sword
-- Metal Gear Rising: Revengeance
-- Ryse: Son of Rome
 - Exanima
+- Ryse: Son of Rome
 - LIZARDS MUST DIE / 2
 - We Who Are About To Die
 - Warhaven
+- Hotline Miami
+- Lollipop Chainsaw
+- Conker's Bad Fur Day
 
-### Classic PC platformers / shareware
-- Jazz Jackrabbit / Jazz Jackrabbit 2
-- Duke Nukem 
+## Co-op, zombies, horror, and survival
 
-### Valve & classic PC FPS roots
-
-- Half-Life / Half-Life 2
-- Portal / Portal 2
-- Counter-Strike: Source / Global Offensive / Counter-Strike 2
-- Team Fortress 2
-- Black Mesa
-- Wolfenstein 3D
-- HROT
-- POSTAL 2
-- Severed Steel
-- Warhammer 40K: Boltgun
-
-### Tactical sims, extraction & PC
-
-- Aim Labs
-- Insurgency / Sandstorm
-- KovaaK's
-- Squad
-- Hell Let Loose
-- Over The Top: WWI
-- Post Scriptum
-- Ghost Recon 
-- Splinter Cell
-- The Cycle: Frontier
-- Marauders
-- Ready or Not
+- Left 4 Dead / Left 4 Dead 2
+- Call of Duty Zombies: World at War and the earlier Black Ops games
+- Helldivers 2
+- GTFO
+- Dead Space anthology and remake
+- Resident Evil 4 / 5 / 7: Biohazard / Village
+- Deep Rock Galactic
+- Sea of Thieves
+- Lethal Company
+- Phasmophobia
+- It Takes Two
+- Warhammer: Vermintide / Darktide
+- Back 4 Blood
 - Killing Floor / Killing Floor 2
-- Holdfast: Nations At War
-- War of Rights
+- Payday 2 / Payday 3
+- Dead Rising / Dead Rising 2
+- Dying Light / Dying Light 2
+- State of Decay / 2
+- Project Zomboid
+- Sons of the Forest
+- DayZ
+- Valheim
+- ARK: Survival Evolved
+- Green Hell
+- The Long Dark
+- Amnesia series
+- Outlast / Outlast II
+- SIGNALIS
+- The Sinking City
+- Detention
+- Dreadmyst
+- Transience
+- No More Room in Hell 2
+- Dead Frontier 2
+- The Forever Winter
+- S.T.A.L.K.E.R.: Shadow of Chernobyl / Clear Sky / Call of Pripyat / S.T.A.L.K.E.R. 2: Heart of Chornobyl
+- STALCRAFT: X
+- SCP: Secret Laboratory
+- SCP: 5K
+- Backrooms: Escape Together
+- Content Warning
+- R.E.P.O.
+- Friday the 13th: The Game
+- Stubbs the Zombie in Rebel Without a Pulse
+- Army of Two
+- Lost Planet / Lost Planet 2
+- Overcooked
+- Castle Crashers
 
-### CRPGs, immersive sims & western RPGs
+## RPGs, loot, and progression
 
+- Pokémon Red / Blue / Yellow / Gold / Silver / Crystal
+- Pokémon Ruby / Sapphire / Emerald / FireRed / LeafGreen
+- Pokémon Stadium
+- Pokémon Snap
+- Final Fantasy VII / X / VII Remake / Rebirth / VII Remake Intergrade
+- Final Fantasy Tactics
 - Baldur's Gate III
 - Divinity: Original Sin
 - Dragon Age: Origins / II / Inquisition
 - Star Wars: Knights of the Old Republic
-- Deus Ex: Human Revolution / Mankind Divided
-- BioShock
-- Dishonored / II / Death of the Outsider
-- Thief: Deadly Shadows
-- Vampire: The Masquerade – Bloodlines
-- Dark Messiah of Might and Magic
+- Mass Effect trilogy / Andromeda / Legendary Edition
+- The Witcher III: Wild Hunt
+- Cyberpunk 2077
 - Chrono Trigger
+- Lost Odyssey
+- South Park: The Stick of Truth / The Fractured But Whole
+- Like a Dragon Gaiden: The Man Who Erased His Name
+- Diablo / Diablo II / IV
+- Titan Quest II
+- FATE
 - Dungeon Siege 2
-- Endalor
+- Darkest Dungeon
 - For the King
-- The Forgotten City
+- Endalor
 - Hell is Us
+- Stardew Valley
+- Animal Crossing
+- The Binding of Isaac
 
-### Browser / Flash / web games
-- Stick RPG
+## Small games, puzzles, and tight loops
+
+- Portal / Portal 2
+- Jazz Jackrabbit / Jazz Jackrabbit 2
+- Stick RPG / Stick RPG 2
 - Fancy Pants Adventures
-- The Powder Game / Powder Game 2 
+- Geometry Wars: Retro Evolved
+- Braid
+- UFO 50
+- Donkey Kong Country
+- Super Mario Land / Wario Land
+- Kirby's Nightmare in Dream Land
+- Yoshi's Story
+- WarioWare
+- LittleBigPlanet
+- Geometry Dash
+- The Stanley Parable
+- The Pedestrian
+- Octodad
+- The Powder Game / Powder Game 2
 - Line Rider
 - Bloons / Bloons Tower Defense
-- Motherload
+- Motherload / Super Motherload
 - Age of War
 - The Last Stand
 - Madness Interactive
@@ -461,9 +309,144 @@ Titles below are grouped by platform **family**.
 - Defend Your Castle
 - Donuts'n'Justice
 - LIGHT NITE
-- Stick RPG 2
 
-### Mobile / social / idle games
+## Sports, racing, and vehicles
+
+- Mario Kart 64 / Double Dash
+- F-Zero X / GX
+- 1080° Avalanche
+- Kirby Air Ride
+- Need for Speed
+- Forza Horizon
+- Burnout Paradise
+- Midnight Club: Los Angeles
+- Rocket League
+- Tony Hawk's Pro Skater
+- Tony Hawk's Underground
+- Skate / Skate 2 / Skate 3 / skate.
+- Wii Sports
+- FIFA
+- Madden NFL
+- Microsoft Flight Simulator
+- Crimson Skies: High Road to Revenge
+
+## Fighters, rhythm, and party
+
+- Tekken 3 / 4
+- Street Fighter IV
+- Mortal Kombat X
+- SoulCalibur IV
+- Dragon Ball Z: Budokai
+- Naruto: Ultimate Ninja
+- Multiversus
+- Guitar Hero / Rock Band
+- Mario Party
+- Fall Guys
+- Ultimate Chicken Horse
+- Worms
+- Boomerang Fu
+- Among Us
+- Crab Game
+- Liar's Bar
+- King of Crabs
+- Totally Accurate Battlegrounds
+
+## MMOs and online worlds
+
+- World of Warcraft
+- RuneScape / Old School RuneScape
+- Star Wars: The Old Republic
+- The Elder Scrolls Online
+- Club Penguin / ToonTown Online
+- AdventureQuest
+- The Lord of the Rings Online
+- TERA
+- Realm of the Mad God Exalt
+- Lost Ark
+- New World
+- Fortnite
+- PUBG: Battlegrounds
+- The Culling
+- Palworld
+- Dark and Darker
+- Schedule I
+- SCUM
+- RV There Yet?
+- Highguard
+
+## Tactics, milsim, and extraction
+
+- Escape from Tarkov and EFT Arena
+- ARC Raiders
+- Squad
+- Hell Let Loose
+- Insurgency / Sandstorm
+- Ready or Not
+- Ground Branch
+- Rising Storm 2: Vietnam
+- Six Days in Fallujah
+- Holdfast: Nations At War
+- War of Rights
+- Post Scriptum
+- Over The Top: WWI
+- Ghost Recon
+- Halo Wars
+- Toy Soldiers
+- Aim Labs
+- KovaaK's
+- The Cycle: Frontier
+- Marauders
+- BattleBit Remastered
+- Bodycam
+- Caliber
+- Deadside
+- Delta Force
+- Hired Ops
+- Operation: Harsh Doorstop
+- PlanetSide 2
+- Ring of Elysium
+- Shatterline
+- Sniper Elite 5
+- Warface
+- World War 3
+- Outriders
+
+## Strategy, builders, and sims
+
+- Age of Empires II–IV / Mythology
+- StarCraft
+- Warcraft II / III
+- Total War
+- Empire Earth
+- Cities: Skylines
+- SimCity 4
+- Satisfactory
+- The Sims / The Sims 2 / The Sims 3
+- Spore
+- Besiege
+- PowerWash Simulator
+- Viva Piñata
+- Nintendogs
+- Brain Age
+- Mount & Blade: Bannerlord
+- League of Legends / Dota 2
+- Smite
+
+## Roguelites and run-based games
+
+- Dead Cells
+- Noita
+- Risk of Rain
+- Brotato
+- Slay the Spire 2
+- Halls of Torment
+- Ravenswatch
+- Thronefall
+- Knightfall
+- Knight's Path: The Tournament
+
+## Mobile, idle, and odds and ends
+
 - Clash of Clans
 - Angry Birds
 - Plants vs. Zombies
@@ -472,7 +455,6 @@ Titles below are grouped by platform **family**.
 - Flappy Bird
 - Doodle Jump
 - Cut the Rope
-- Geometry Dash
 - Candy Crush Saga
 - Bejeweled
 - Words With Friends
@@ -482,55 +464,12 @@ Titles below are grouped by platform **family**.
 - MineSweeper Rush
 - Prominence Poker
 - Zombieville USA 3D
-
-### Walking sims & vignette games
-
-- The Stanley Parable
-- Outer Wilds
-- A Short Hike
 - The Low Road
 - Mad Experiments: Escape Room
-- Octodad
 - Pineapple on Pizza
-- The Pedestrian
-
-### Strategy / 4X / RTS / builders / roguelites
-
-- Besiege
-- Brotato
-- Age of Empires II–IV / Mythology
-- StarCraft
-- Warcraft III
-- Total War
-- Cities: Skylines
-- SimCity 4
-- Satisfactory
-- Noita
-- Risk of Rain
-- The Binding of Isaac
-- Dead Cells
-- Slay the Spire 2
-- Darkest Dungeon
-- The Sims / The Sims 2 / The Sims 3
-- Spore
-- Diablo
-- Warcraft II
-- Empire Earth
-- FATE
-- Hotline Miami
-- Braid
-- Halls of Torment
-- Highguard
-- Knightfall
-- Knight's Path: The Tournament
 - Lost Potato
 - MannaRites
-- PowerWash Simulator
 - Procrastinaut
-- Ravenswatch
 - Space Gladiators
 - Star Birds
-- Super Motherload
-- Thronefall
-- Titan Quest II
-- UFO 50
+- The Precinct
