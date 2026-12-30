@@ -76,7 +76,7 @@ Live streaming and gaming content creation for YouTube, Twitch, Mixer, TikTok, a
   <div class="history-meta">Houston City College · Houston, TX</div>
 </div>
 
-Code (C# / C++ / Blueprints-level), design pipelines, technical art, level design, project development, QA, production milestones, alt-controller experiments, degree capstones, and portfolio prep.
+Coursework in C#, C++, and Blueprints, gameplay systems, level design, technical art, modeling and materials, QA, version control, documentation, and production. Capstones and portfolio work are below.
 
 - Playable portfolio work in Unreal & Unity. See [Projects](projects).
 - BREATHE Arcade capstone: breath-controlled Unity game with MCU serial input. See [Projects](projects#breathe-arcade).
