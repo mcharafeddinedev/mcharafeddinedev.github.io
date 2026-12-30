@@ -36,7 +36,7 @@ Unreal Engine 5 · C++ & Blueprints · Capstone Project · Released (PC & Arcade
 <p class="role-title">Solo Developer</p>
 <p class="role-detail">Design, C++ and Blueprints, build, and publishing for PC and an arcade cabinet. Art sourced or purchased.</p>
 
-An endless runner for PC and an arcade cabinet. Change lanes, grab pickups, and watch the run speed up across six visual themes. The feel was tuned on both the desktop and the cabinet.
+An endless runner for PC and an arcade cabinet. Change lanes, grab pickups, and watch the run speed up across six visual themes. The feel was tuned and finalized after testing on desktop, laptop, and in the cabinet itself.
 
 <p align="center">
   <img class="shot frame-overclocked" src="/assets/images/overclocked-data-dash-max.png" alt="OVERCLOCKED: Data Dash MAX" style="max-width: 600px; width: 100%;">
